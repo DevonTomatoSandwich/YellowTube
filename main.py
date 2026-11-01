@@ -5,10 +5,12 @@ import url_methods as url_methods
 import single_track
 import playlist
 from tkinter import filedialog as fd
-from tkinter import messagebox
 from datetime import datetime
 from threading import Thread
 from loading_label import LoadingLabel
+import sys
+
+dummy_out_dir = r"C:\Users\Jack\Desktop\Music\TESTTODELETE"  # \timerz"
 
 # from time import sleep
 
@@ -36,33 +38,13 @@ normalFont = tkFont.Font(family="Helvetica", size=12, weight=tkFont.NORMAL)
 entryFont = tkFont.Font(family="Helvetica", size=10, weight=tkFont.NORMAL)
 
 
-# todo own file
-
-# old redirect that updated by line may be useful later
-# class Redirect:
-
-#     def __init__(self, widget, autoscroll=True):
-#         self.output = ""
-#         self.autoscroll = autoscroll
-#         # self.msg = ""
-
-#     def write(self, text):
-#         # self.msg += f"Redirect {datetime.now()} {text}\n"
-#         self.widget.insert("end", text)
-#         if self.autoscroll:
-#             self.widget.see("end")  # autoscroll
-
-#     def flush(self):
-#         pass
-
-
 # Modal for single/playlist
 class Modal(tk.Toplevel):
     def __init__(self, master, url, *args):
         tk.Toplevel.__init__(self, master, *args)
         self.title("Download Type")
-
         self.configure(background=background_color)
+        self.output = ""
 
         # Window size
         width = 400
@@ -89,11 +71,25 @@ class Modal(tk.Toplevel):
         def on_single_click():
             log("Single track was chosen")
             # _url = j_url.reform_url_as_track(url)
-            output_dir = fd.askdirectory(
-                title="Select the directory to download the track"
-            )
-            single_track.download(url, output_dir, log)
-            self.result = "single"
+            # output_dir = fd.askdirectory(
+            #     title="Select the directory to download the track"
+            # )
+
+            # Clear text output
+            text.delete(1.0, tk.END)
+
+            # Show the progress bar
+            show_progress_bar()
+
+            thread = SingleThread(url, dummy_out_dir)  # todo output_dir
+            thread.start()
+            monitor(thread)
+            self.output = thread.output
+            # self.output = single_track.download(
+            #     url,
+            #     dummy_out_dir,  # output_dir,
+            #     self.download_hook,
+            # )
 
         singleButton = tk.Button(
             options_frame,
@@ -107,11 +103,20 @@ class Modal(tk.Toplevel):
         def on_playlist_click():
             log("Playlist was chosen")
             # _url = j_url.reform_url_as_playlist(url)
-            output_dir = fd.askdirectory(
-                title="Select the directory to download the playlist"
-            )
-            playlist.download(url, output_dir)
-            self.result = "playlist"
+            # output_dir = fd.askdirectory(
+            #     title="Select the directory to download the playlist"
+            # )
+
+            # Clear text output
+            text.delete(1.0, tk.END)
+
+            # Show the progress bar
+            show_progress_bar()
+
+            thread = PlaylistThread(url, dummy_out_dir)  # todo output_dir
+            thread.start()
+            monitor(thread)
+            self.output = thread.output
 
         playlistButton = tk.Button(
             options_frame,
@@ -141,72 +146,38 @@ youtubeLabel = tk.Label(
 youtubeLabel.pack(side=tk.LEFT, anchor="w")
 
 # Youtube url edit
-youtubeEntry = tk.Entry(youtube_frame, width=200, font=entryFont, bg=background_color)
-youtubeEntry.pack(side=tk.LEFT, anchor="w", padx=5)
 
+entry_text = tk.StringVar()
+youtubeEntry = tk.Entry(
+    youtube_frame,
+    width=200,
+    font=entryFont,
+    bg=background_color,
+    textvariable=entry_text,
+)
+youtubeEntry.pack(side=tk.LEFT, anchor="w", padx=5)
+entry_text.set("https://www.youtube.com/watch?v=ojFsmDqj9VI")
 
 # Download button
-def on_download_click():
-    url = youtubeEntry.get()
-
-    match url_methods.type(url):
-        case "single":
-            log("single track was detected")
-            output_dir = fd.askdirectory(
-                title="Select the directory to download the track"
-            )
-            single_track.download(url, output_dir, log)
-        case "playlist":
-            log("playlist")
-            output_dir = fd.askdirectory(
-                title="Select the directory to download the playlist"
-            )
-            playlist.download(url, output_dir)
-
-        case "single_and_playlist":
-            log("single track and playlist were detected")
-
-            singleOrPlaylistModal = Modal(root, url)
-
-            # if mb.askokcancel('Download?', 'Do you want to download this as a single mp3?'):
-            #   pass
-            # else
-            #   pass
-        case "not youtube":
-            messagebox.showerror(
-                "Error",
-                f"Url was not detected as youtube, needs to contain 'www.youtube.com/'",
-            )
-        case "no track or playlist detected":
-            messagebox.showerror(
-                "Error",
-                f"Url could not detect a track or playlist. Tracks must have '/watch?v=' playlists must have either '/playlist?list=' or '&list='",
-            )
-        case _:
-            log(f"Url type not accounted for {url_methods.type(url)}")
 
 
-# todo remove if not needed
-class CustomThread(Thread):
-    def __init__(self):
+# todo make super class for these
+class SingleThread(Thread):
+    def __init__(self, _url, _output_dir):
         super().__init__()
+        self.url = _url
+        self.output_dir = _output_dir
         self.percent = 0
+        self.count = 0  # todo for debugging
+        self.output = ""
+        self.first = True
 
     def run(self):
-        # execute a task
-        # for i in range(3):
-        #     print(f"Task running... {i+1}/3")
-        #     self.percent = (int)(100 * (i + 1) / 3)
-        #     sleep(1)
-        # print("Task completed!")
-
-        output = single_track.download(
-            "https://www.youtube.com/watch?v=UeHd4wLrpJg",
-            r"C:\Users\Jack\Desktop\Music\TESTTODELETE",
+        self.output = single_track.download(
+            self.url,
+            self.output_dir,
             self.download_hook,
         )
-
-        self.result = output
 
     def download_hook(self, d):
         if d["status"] == "finished" or d["status"] == "downloading":
@@ -224,12 +195,53 @@ class CustomThread(Thread):
         print(f"self.percent = '{self.percent}'")
 
 
+class PlaylistThread(Thread):
+    def __init__(self, _url, _output_dir):
+        super().__init__()
+        self.url = _url
+        self.output_dir = _output_dir
+        self.percent = 0
+        self.count = 0  # todo for debugging
+        self.output = ""
+        self.first = True
+
+    def run(self):
+        self.output = playlist.download(
+            self.url,
+            self.output_dir,
+            self.download_hook,
+        )
+
+    def download_hook(self, d):
+        if d["status"] == "finished" or d["status"] == "downloading":
+            print(f"bytes={d["downloaded_bytes"]}/{d["total_bytes"]}")
+
+        if d["status"] == "finished":
+            print("Done downloading, now post-processing ...")
+
+        if d["status"] == "error":
+            print("An error was detected, error info: <<<<<<<<<")
+            print(d["info_dict"])
+            print(">>>>>>>>> end error info")
+
+        self.percent = (int)(100 * d["downloaded_bytes"] / d["total_bytes"])
+        print(f"self.percent = '{self.percent}'")
+
+
+# todo this is so reliant on thread that it should go in base class of single/playlist downloader threads
 def monitor(thread):
+    thread.count += 1
     if thread.is_alive():
         progress_bar["value"] = thread.percent
+        if thread.percent > 1 and thread.first:
+            # todo remove
+            print("******************** count3 ********************")
+            print(sys.stdout.output)
+            print("******************** count3 ********************")
+            thread.first = False
         root.after(100, lambda: monitor(thread))
     else:
-        text.insert("end", thread.result)
+        text.insert("end", thread.output)
         text.see("end")  # autoscroll to end
 
         # Enable the button again
@@ -244,27 +256,82 @@ def monitor(thread):
 
 
 def show_progress_bar():
-    # progress_grid_frame
-    # progress_grid_frame.pack(fill="x")
     progress_bar.grid(row=0, column=0, sticky=tk.EW)
     anim.grid(row=0, column=2, sticky=tk.EW)
+
+
+def on_download_click():
+    url = youtubeEntry.get()
+
+    match url_methods.type(url):
+        case "single":
+            # output_dir = fd.askdirectory(
+            #     title="Select the directory to download the playlist"
+            # )
+
+            # Clear text output
+            text.delete(1.0, tk.END)
+
+            # Show the progress bar
+            show_progress_bar()
+
+            thread = SingleThread(url, dummy_out_dir)
+            thread.start()
+            monitor(thread)
+            return thread.output
+
+            # return single_track.download(
+            #     url,
+            #     r"C:\Users\Jack\Desktop\Music\TESTTODELETE",  # output_dir,
+            #     self.download_hook,
+            # )
+        case "playlist":
+            # output_dir = fd.askdirectory(
+            #     title="Select the directory to download the playlist"
+            # )
+
+            # Clear text output
+            text.delete(1.0, tk.END)
+
+            # Show the progress bar
+            show_progress_bar()
+
+            thread = PlaylistThread(url, dummy_out_dir)
+            thread.start()
+            monitor(thread)
+            return thread.output
+
+            # return playlist.download(
+            #     url,
+            #     r"C:\Users\Jack\Desktop\Music\TESTTODELETE\playlist",  # output_dir,
+            #     self.download_hook,
+            # )
+            # playlist.download(url, output_dir)
+            # return ""
+        case "single_and_playlist":
+            log("single track and playlist were detected")
+
+            modal = Modal(root, url)
+            log("after modal")
+            root.wait_window(modal)
+            log("after wait")
+            return modal.output
+        case "not youtube":
+            return "Error: Url was not detected as youtube, needs to contain 'www.youtube.com/'"
+        case "no track or playlist detected":
+            return "Error: Url could not detect a track or playlist. Tracks must have '/watch?v=' playlists must have either '/playlist?list=' or '&list='"
+        case _:
+            return f"Url type not accounted for {url_methods.type(url)}"
 
 
 def handle_click():
     # Disable the button to prevent multiple clicks
     downloadButton.config(state=tk.DISABLED)
 
-    # Clear text output
-    text.delete(1.0, tk.END)
-
-    # Show the progress bar
-    # progress_bar.pack(padx=10, pady=10, fill=tk.X, expand=True)
-    # progress_bar.pack(fill=tk.BOTH, side=tk.TOP)
-    show_progress_bar()
-
-    thread = CustomThread()
-    thread.start()
-    monitor(thread)
+    on_download_click()
+    # thread = CustomThread()
+    # thread.start()
+    # monitor(thread)
 
 
 download_grid_frame = tk.Frame(root, width=250, height=40, bg=background_color)
@@ -295,11 +362,6 @@ progress_grid_frame.pack(fill="x")
 progress_grid_frame.grid_columnconfigure(0, weight=1)
 
 progress_bar = ttk.Progressbar(progress_grid_frame, mode="determinate")
-# show_progress_bar()
-# progress_bar.grid_forget()
-# progress_bar.pack(padx=10, pady=10, fill=tk.X, expand=True)
-# progress_bar.pack(fill=tk.BOTH, side=tk.TOP)
-# progress_bar.pack_forget()
 
 frame = tk.Frame(root, bg=background_color)
 frame.pack(expand=True, fill="both")

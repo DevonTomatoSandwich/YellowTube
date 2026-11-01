@@ -3,6 +3,8 @@ from pathlib import Path
 from yt_dlp import YoutubeDL
 
 
+# todo docstrings
+# todo can i get ffmpeg logs too? if so live logs may be better
 def download(url, output_dir, download_hook):
 
     # all info can be found in https://github.com/yt-dlp/yt-dlp/blob/master/yt_dlp/YoutubeDL.py#L230
@@ -46,10 +48,13 @@ def download(url, output_dir, download_hook):
     redirect = Redirect()
     sys.stdout = redirect
 
+    print(f"Started getting info for the single track")
+
     with YoutubeDL(ydl_opts) as ydl:
         ydl.download([url])
 
-    print(f"\n Finished Downloading ! file output to {output_dir}")
+    print(f"\nfile output to {output_dir}")
+    print(f"Finished !!!")
 
     sys.stdout = old_stdout
 
@@ -123,4 +128,7 @@ if __name__ == "__main__":
     output_dir = Path(sys.argv[2]) if len(sys.argv) > 2 else Path.cwd() / "downloads"
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    download(url, output_dir, print)
+    def dummy_hook(d):
+        pass
+
+    download(url, output_dir, dummy_hook)
