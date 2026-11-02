@@ -1,0 +1,910 @@
+2026-11-02 22:12:39.500502 - processing 'Started getting info for the single track' 1
+2026-11-02 22:14:09.442512 - processing 'Started getting info for the single track' 1
+2026-11-02 22:14:09.666139 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 22:14:09.666810 - 2.0
+2026-11-02 22:14:09.667313 - 2.9
+2026-11-02 22:14:09.781964 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 22:14:09.782826 - 3.0
+2026-11-02 22:14:09.783583 - 3.9
+2026-11-02 22:14:11.166457 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 22:14:11.167976 - 4.0
+2026-11-02 22:14:11.169051 - 4.9
+2026-11-02 22:14:11.384591 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 22:14:11.388511 - 5.0
+2026-11-02 22:14:11.388970 - 5.9
+2026-11-02 22:14:11.805281 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 22:14:11.805770 - 6.0
+2026-11-02 22:14:11.806414 - 6.9
+2026-11-02 22:14:11.915364 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 22:14:11.916160 - 7.0
+2026-11-02 22:14:11.916647 - 7.9
+2026-11-02 22:14:13.103582 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 22:14:13.104117 - 8.0
+2026-11-02 22:14:13.104492 - 8.9
+2026-11-02 22:14:14.191481 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 22:14:14.192495 - 9.0
+2026-11-02 22:14:14.193100 - 9.6
+2026-11-02 22:14:14.304528 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 22:14:14.312331 - 10.0
+2026-11-02 22:14:14.312972 - 10.10
+2026-11-02 22:14:14.997535 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 22:14:14.999584 - 11.0
+2026-11-02 22:14:15.000612 - 11.14
+2026-11-02 22:14:15.108734 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 12
+2026-11-02 22:14:15.214103 - processing 'Finished !!!' 13
+2026-11-02 22:14:15.215321 - 13.0
+2026-11-02 22:14:15.216396 - 13.8
+2026-11-02 22:18:58.809485 - processing 'Started getting info for the single track' 1
+2026-11-02 22:18:59.029436 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 22:18:59.029936 - 2.0
+2026-11-02 22:18:59.030416 - 2.9
+2026-11-02 22:18:59.133479 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 22:18:59.135217 - 3.0
+2026-11-02 22:18:59.136416 - 3.9
+2026-11-02 22:19:00.497736 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 22:19:00.500060 - 4.0
+2026-11-02 22:19:00.501067 - 4.9
+2026-11-02 22:19:00.721845 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 22:19:00.723143 - 5.0
+2026-11-02 22:19:00.724254 - 5.9
+2026-11-02 22:19:01.046671 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 22:19:01.048474 - 6.0
+2026-11-02 22:19:01.049700 - 6.9
+2026-11-02 22:19:01.152383 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 22:19:01.153392 - 7.0
+2026-11-02 22:19:01.165696 - 7.9
+2026-11-02 22:19:02.424911 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 22:19:02.425600 - 8.0
+2026-11-02 22:19:02.425956 - 8.9
+2026-11-02 22:19:03.619244 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 22:19:03.619572 - 9.0
+2026-11-02 22:19:03.619781 - 9.6
+2026-11-02 22:19:03.720611 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 22:19:03.721853 - 10.0
+2026-11-02 22:19:03.722393 - 10.10
+2026-11-02 22:19:03.836163 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 22:19:03.837966 - 11.0
+2026-11-02 22:19:03.839279 - 11.14
+2026-11-02 22:19:03.949539 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 12
+2026-11-02 22:19:04.060568 - processing 'Finished !!!' 13
+2026-11-02 22:19:04.061798 - 13.0
+2026-11-02 22:19:04.062487 - 13.8
+2026-11-02 22:19:08.449195 - processing 'Started getting info for the single track' 1
+2026-11-02 22:19:08.552327 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 22:19:08.554052 - 2.0
+2026-11-02 22:19:08.555213 - 2.9
+2026-11-02 22:19:08.657659 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 22:19:08.659216 - 3.0
+2026-11-02 22:19:08.660141 - 3.9
+2026-11-02 22:19:09.640800 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 22:19:09.642081 - 4.0
+2026-11-02 22:19:09.642767 - 4.9
+2026-11-02 22:19:09.962949 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 22:19:09.963469 - 5.0
+2026-11-02 22:19:09.963913 - 5.9
+2026-11-02 22:19:10.281724 - processing '[youtube] ojFsmDqj9VI: Downloading player 4efb8b2c-main' 6
+2026-11-02 22:19:10.282138 - 6.0
+2026-11-02 22:19:10.282716 - 6.9
+2026-11-02 22:19:10.394590 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 22:19:10.395131 - 7.0
+2026-11-02 22:19:10.395565 - 7.9
+2026-11-02 22:19:11.541242 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 22:19:11.541862 - 8.0
+2026-11-02 22:19:11.542280 - 8.9
+2026-11-02 22:19:12.530398 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 22:19:12.551496 - 9.0
+2026-11-02 22:19:12.551995 - 9.6
+2026-11-02 22:19:12.653428 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 22:19:12.655110 - 10.0
+2026-11-02 22:19:12.656127 - 10.10
+2026-11-02 22:19:12.761030 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 22:19:12.761958 - 11.0
+2026-11-02 22:19:12.762666 - 11.14
+2026-11-02 22:19:12.866921 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 12
+2026-11-02 22:19:12.975944 - processing 'Finished !!!' 13
+2026-11-02 22:19:12.977368 - 13.0
+2026-11-02 22:19:12.978204 - 13.8
+2026-11-02 22:19:40.301683 - single track and playlist were detected
+2026-11-02 22:19:40.306634 - after modal
+2026-11-02 22:19:47.861949 - processing 'Started getting info for the single track' 14
+2026-11-02 22:19:47.966386 - processing '[youtube:tab] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI&list=PLOg2MGjfKpDU' 15
+2026-11-02 22:19:48.068346 - processing '[youtube:tab] Downloading just the video ojFsmDqj9VI because of --no-playlist' 16
+2026-11-02 22:19:48.175601 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 17
+2026-11-02 22:19:48.176426 - 17.0
+2026-11-02 22:19:48.177574 - 17.9
+2026-11-02 22:19:48.289336 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 18
+2026-11-02 22:19:48.290462 - 18.0
+2026-11-02 22:19:48.291523 - 18.9
+2026-11-02 22:19:49.266334 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 19
+2026-11-02 22:19:49.267734 - 19.0
+2026-11-02 22:19:49.268826 - 19.9
+2026-11-02 22:19:49.586831 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 20
+2026-11-02 22:19:49.588544 - 20.0
+2026-11-02 22:19:49.589506 - 20.9
+2026-11-02 22:19:49.908633 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 21
+2026-11-02 22:19:49.909753 - 21.0
+2026-11-02 22:19:49.910908 - 21.9
+2026-11-02 22:19:50.018903 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 22
+2026-11-02 22:19:50.019710 - 22.0
+2026-11-02 22:19:50.020142 - 22.9
+2026-11-02 22:19:51.284839 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 23
+2026-11-02 22:19:51.287031 - 23.0
+2026-11-02 22:19:51.288269 - 23.9
+2026-11-02 22:19:52.483941 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 24
+2026-11-02 22:19:52.485184 - 24.0
+2026-11-02 22:19:52.485907 - 24.6
+2026-11-02 22:19:52.594701 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 25
+2026-11-02 22:19:52.596475 - 25.0
+2026-11-02 22:19:52.597597 - 25.10
+2026-11-02 22:19:52.706817 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 26
+2026-11-02 22:19:52.708201 - 26.0
+2026-11-02 22:19:52.708961 - 26.14
+2026-11-02 22:19:52.813086 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 27
+2026-11-02 22:19:52.920444 - processing 'Finished !!!' 28
+2026-11-02 22:19:52.921789 - 28.0
+2026-11-02 22:19:52.922477 - 28.8
+2026-11-02 22:21:42.270473 - after wait
+2026-11-02 22:21:49.950881 - processing 'Started getting info for the single track' 1
+2026-11-02 22:21:50.191674 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 22:21:50.192715 - 2.0
+2026-11-02 22:21:50.193774 - 2.9
+2026-11-02 22:21:50.294948 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 22:21:50.295979 - 3.0
+2026-11-02 22:21:50.296661 - 3.9
+2026-11-02 22:21:51.685216 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 22:21:51.687448 - 4.0
+2026-11-02 22:21:51.688496 - 4.9
+2026-11-02 22:21:51.896594 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 22:21:51.897678 - 5.0
+2026-11-02 22:21:51.898869 - 5.9
+2026-11-02 22:21:52.224090 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 22:21:52.224903 - 6.0
+2026-11-02 22:21:52.225381 - 6.9
+2026-11-02 22:21:52.439935 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 22:21:52.440540 - 7.0
+2026-11-02 22:21:52.440976 - 7.9
+2026-11-02 22:21:53.830383 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 22:21:53.831821 - 8.0
+2026-11-02 22:21:53.832835 - 8.9
+2026-11-02 22:21:54.955584 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 22:21:54.956700 - 9.0
+2026-11-02 22:21:54.957190 - 9.6
+2026-11-02 22:21:55.061352 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 22:21:55.062819 - 10.0
+2026-11-02 22:21:55.063348 - 10.10
+2026-11-02 22:21:55.173349 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 22:21:55.175502 - 11.0
+2026-11-02 22:21:55.176444 - 11.14
+2026-11-02 22:21:55.283292 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 12
+2026-11-02 22:21:55.390297 - processing 'Finished !!!' 13
+2026-11-02 22:21:55.391973 - 13.0
+2026-11-02 22:21:55.392828 - 13.8
+2026-11-02 22:21:59.918005 - single track and playlist were detected
+2026-11-02 22:21:59.920758 - after modal
+2026-11-02 22:22:01.015331 - processing 'Started getting info for the single track' 1
+2026-11-02 22:22:01.118511 - processing '[youtube:tab] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI&list=PLOg2MGjfKpDU' 2
+2026-11-02 22:22:01.223183 - processing '[youtube:tab] Downloading just the video ojFsmDqj9VI because of --no-playlist' 3
+2026-11-02 22:22:01.326016 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 4
+2026-11-02 22:22:01.326427 - 4.0
+2026-11-02 22:22:01.326707 - 4.9
+2026-11-02 22:22:01.433996 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 5
+2026-11-02 22:22:01.434391 - 5.0
+2026-11-02 22:22:01.434642 - 5.9
+2026-11-02 22:22:02.404107 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 6
+2026-11-02 22:22:02.407207 - 6.0
+2026-11-02 22:22:02.408526 - 6.9
+2026-11-02 22:22:02.617627 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 7
+2026-11-02 22:22:02.619369 - 7.0
+2026-11-02 22:22:02.620586 - 7.9
+2026-11-02 22:22:02.929789 - processing '[youtube] ojFsmDqj9VI: Downloading player 4efb8b2c-main' 8
+2026-11-02 22:22:02.931454 - 8.0
+2026-11-02 22:22:02.932696 - 8.9
+2026-11-02 22:22:03.045394 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 9
+2026-11-02 22:22:03.046203 - 9.0
+2026-11-02 22:22:03.046622 - 9.9
+2026-11-02 22:22:04.199800 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 10
+2026-11-02 22:22:04.200367 - 10.0
+2026-11-02 22:22:04.200747 - 10.9
+2026-11-02 22:22:05.368503 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 11
+2026-11-02 22:22:05.369076 - 11.0
+2026-11-02 22:22:05.369399 - 11.6
+2026-11-02 22:22:05.474131 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 12
+2026-11-02 22:22:05.474440 - 12.0
+2026-11-02 22:22:05.474813 - 12.10
+2026-11-02 22:22:05.583946 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 13
+2026-11-02 22:22:05.585680 - 13.0
+2026-11-02 22:22:05.586780 - 13.14
+2026-11-02 22:22:05.699898 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 14
+2026-11-02 22:22:05.811890 - processing 'Finished !!!' 15
+2026-11-02 22:22:05.812800 - 15.0
+2026-11-02 22:22:05.813793 - 15.8
+2026-11-02 22:26:34.726760 - after wait
+2026-11-02 22:26:40.685317 - processing 'Started getting info for the single track' 1
+2026-11-02 22:26:40.928123 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 22:26:40.928580 - 2.0
+2026-11-02 22:26:40.929107 - 2.9
+2026-11-02 22:26:41.031216 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 22:26:41.032705 - 3.0
+2026-11-02 22:26:41.033491 - 3.9
+2026-11-02 22:26:42.279487 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 22:26:42.279961 - 4.0
+2026-11-02 22:26:42.280487 - 4.9
+2026-11-02 22:26:42.495194 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 22:26:42.495829 - 5.0
+2026-11-02 22:26:42.496279 - 5.9
+2026-11-02 22:26:42.710748 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 22:26:42.711777 - 6.0
+2026-11-02 22:26:42.712242 - 6.9
+2026-11-02 22:26:42.922232 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 22:26:42.923053 - 7.0
+2026-11-02 22:26:42.923563 - 7.9
+2026-11-02 22:26:44.199558 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 22:26:44.200053 - 8.0
+2026-11-02 22:26:44.200347 - 8.9
+2026-11-02 22:26:45.212024 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 22:26:45.212418 - 9.0
+2026-11-02 22:26:45.227570 - 9.6
+2026-11-02 22:26:45.348709 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 22:26:45.349211 - 10.0
+2026-11-02 22:26:45.349595 - 10.10
+2026-11-02 22:26:45.557121 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 22:26:45.557455 - 11.0
+2026-11-02 22:26:45.557741 - 11.14
+2026-11-02 22:26:45.665360 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 12
+2026-11-02 22:26:45.777603 - processing 'Finished !!!' 13
+2026-11-02 22:26:45.778052 - 13.0
+2026-11-02 22:26:45.778644 - 13.8
+2026-11-02 22:26:55.913261 - single track and playlist were detected
+2026-11-02 22:26:55.914979 - after modal
+2026-11-02 22:26:57.461653 - processing 'Started getting info for the single track' 1
+2026-11-02 22:26:57.563642 - processing '[youtube:tab] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI&list=PLOg2MGjfKpDU' 2
+2026-11-02 22:26:57.565128 - 2.0
+2026-11-02 22:26:57.566055 - 2.13
+2026-11-02 22:26:57.667049 - processing '[youtube:tab] Downloading just the video ojFsmDqj9VI because of --no-playlist' 3
+2026-11-02 22:26:57.668399 - 3.0
+2026-11-02 22:26:57.669163 - 3.13
+2026-11-02 22:26:57.773065 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 4
+2026-11-02 22:26:57.773994 - 4.0
+2026-11-02 22:26:57.774555 - 4.9
+2026-11-02 22:26:57.886414 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 5
+2026-11-02 22:26:57.887778 - 5.0
+2026-11-02 22:26:57.888646 - 5.9
+2026-11-02 22:26:58.855720 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 6
+2026-11-02 22:26:58.856680 - 6.0
+2026-11-02 22:26:58.857358 - 6.9
+2026-11-02 22:26:59.178863 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 7
+2026-11-02 22:26:59.179979 - 7.0
+2026-11-02 22:26:59.180546 - 7.9
+2026-11-02 22:26:59.504098 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 8
+2026-11-02 22:26:59.505961 - 8.0
+2026-11-02 22:26:59.506940 - 8.9
+2026-11-02 22:26:59.832042 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 9
+2026-11-02 22:26:59.832687 - 9.0
+2026-11-02 22:26:59.832966 - 9.9
+2026-11-02 22:27:01.254215 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 10
+2026-11-02 22:27:01.254851 - 10.0
+2026-11-02 22:27:01.255212 - 10.9
+2026-11-02 22:27:02.330842 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 11
+2026-11-02 22:27:02.331649 - 11.0
+2026-11-02 22:27:02.332195 - 11.6
+2026-11-02 22:27:02.433436 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 12
+2026-11-02 22:27:02.435096 - 12.0
+2026-11-02 22:27:02.436114 - 12.10
+2026-11-02 22:27:02.550897 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 13
+2026-11-02 22:27:02.552314 - 13.0
+2026-11-02 22:27:02.553329 - 13.14
+2026-11-02 22:27:02.662753 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 14
+2026-11-02 22:27:02.767574 - processing 'Finished !!!' 15
+2026-11-02 22:27:02.768876 - 15.0
+2026-11-02 22:27:02.770026 - 15.8
+2026-11-02 22:27:16.232422 - after wait
+2026-11-02 22:29:01.510680 - single track and playlist were detected
+2026-11-02 22:29:01.513236 - after modal
+2026-11-02 22:29:02.638044 - processing 'Started getting info for the single track' 1
+2026-11-02 22:29:02.639046 - after wait
+2026-11-02 22:29:02.841455 - processing '[youtube:tab] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI&list=PLOg2MGjfKpDU' 2
+2026-11-02 22:29:02.842234 - 2.0
+2026-11-02 22:29:02.842446 - 2.13
+2026-11-02 22:29:02.947527 - processing '[youtube:tab] Downloading just the video ojFsmDqj9VI because of --no-playlist' 3
+2026-11-02 22:29:02.948145 - 3.0
+2026-11-02 22:29:02.949342 - 3.13
+2026-11-02 22:29:03.061603 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 4
+2026-11-02 22:29:03.062288 - 4.0
+2026-11-02 22:29:03.062674 - 4.9
+2026-11-02 22:29:03.170546 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 5
+2026-11-02 22:29:03.170995 - 5.0
+2026-11-02 22:29:03.171611 - 5.9
+2026-11-02 22:29:04.500664 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 6
+2026-11-02 22:29:04.501852 - 6.0
+2026-11-02 22:29:04.502631 - 6.9
+2026-11-02 22:29:04.826984 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 7
+2026-11-02 22:29:04.827591 - 7.0
+2026-11-02 22:29:04.828710 - 7.9
+2026-11-02 22:29:05.040288 - processing '[youtube] ojFsmDqj9VI: Downloading player e784b7f5-main' 8
+2026-11-02 22:29:05.040665 - 8.0
+2026-11-02 22:29:05.040911 - 8.9
+2026-11-02 22:29:05.151314 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 9
+2026-11-02 22:29:05.151574 - 9.0
+2026-11-02 22:29:05.151988 - 9.9
+2026-11-02 22:29:06.126305 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 10
+2026-11-02 22:29:06.127132 - 10.0
+2026-11-02 22:29:06.127458 - 10.9
+2026-11-02 22:29:07.193533 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 11
+2026-11-02 22:29:07.207773 - 11.0
+2026-11-02 22:29:07.208332 - 11.6
+2026-11-02 22:29:07.310636 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 12
+2026-11-02 22:29:07.311134 - 12.0
+2026-11-02 22:29:07.311481 - 12.10
+2026-11-02 22:29:08.066819 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 13
+2026-11-02 22:29:08.067656 - 13.0
+2026-11-02 22:29:08.068610 - 13.14
+2026-11-02 22:29:08.175990 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 14
+2026-11-02 22:29:08.283352 - processing 'Finished !!!' 15
+2026-11-02 22:29:08.285245 - 15.0
+2026-11-02 22:29:08.286312 - 15.8
+2026-11-02 22:35:56.264902 - single track and playlist were detected
+2026-11-02 22:35:56.266499 - after modal
+2026-11-02 22:35:57.432330 - processing 'Started getting info for the single track' 1
+2026-11-02 22:35:57.433878 - after wait
+2026-11-02 22:35:57.671997 - processing '[youtube:tab] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI&list=PLOg2MGjfKpDU' 2
+2026-11-02 22:35:57.672417 - 2.0
+2026-11-02 22:35:57.672865 - 2.13
+2026-11-02 22:35:57.773423 - processing '[youtube:tab] Downloading just the video ojFsmDqj9VI because of --no-playlist' 3
+2026-11-02 22:35:57.773757 - 3.0
+2026-11-02 22:35:57.774258 - 3.13
+2026-11-02 22:35:57.883258 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 4
+2026-11-02 22:35:57.883561 - 4.0
+2026-11-02 22:35:57.883747 - 4.9
+2026-11-02 22:35:57.991727 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 5
+2026-11-02 22:35:57.991990 - 5.0
+2026-11-02 22:35:57.992474 - 5.9
+2026-11-02 22:35:59.410967 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 6
+2026-11-02 22:35:59.412984 - 6.0
+2026-11-02 22:35:59.414023 - 6.9
+2026-11-02 22:35:59.626893 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 7
+2026-11-02 22:35:59.627275 - 7.0
+2026-11-02 22:35:59.627719 - 7.9
+2026-11-02 22:35:59.847776 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 8
+2026-11-02 22:35:59.848964 - 8.0
+2026-11-02 22:35:59.850015 - 8.9
+2026-11-02 22:35:59.955754 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 9
+2026-11-02 22:35:59.956030 - 9.0
+2026-11-02 22:35:59.956650 - 9.9
+2026-11-02 22:36:00.934690 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 10
+2026-11-02 22:36:00.935119 - 10.0
+2026-11-02 22:36:00.935309 - 10.9
+2026-11-02 22:36:01.908199 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 11
+2026-11-02 22:36:01.908587 - 11.0
+2026-11-02 22:36:01.908793 - 11.6
+2026-11-02 22:36:02.016181 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 12
+2026-11-02 22:36:02.016507 - 12.0
+2026-11-02 22:36:02.016788 - 12.10
+2026-11-02 22:36:02.679029 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 13
+2026-11-02 22:36:02.680146 - 13.0
+2026-11-02 22:36:02.680871 - 13.14
+2026-11-02 22:36:02.790225 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 14
+2026-11-02 22:36:02.905119 - processing 'Finished !!!' 15
+2026-11-02 22:36:02.906461 - 15.0
+2026-11-02 22:36:02.907726 - 15.8
+2026-11-02 22:39:39.567170 - single track and playlist were detected
+2026-11-02 22:39:39.568913 - after modal
+2026-11-02 22:39:40.440498 - processing 'Started getting info for the single track' 1
+2026-11-02 22:39:40.441709 - after wait
+2026-11-02 22:39:40.546024 - processing '[youtube:tab] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI&list=PLOg2MGjfKpDU' 2
+2026-11-02 22:39:40.547097 - 2.0
+2026-11-02 22:39:40.548163 - 2.13
+2026-11-02 22:39:40.655069 - processing '[youtube:tab] Downloading just the video ojFsmDqj9VI because of --no-playlist' 3
+2026-11-02 22:39:40.655387 - 3.0
+2026-11-02 22:39:40.655690 - 3.13
+2026-11-02 22:39:40.763735 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 4
+2026-11-02 22:39:40.764446 - 4.0
+2026-11-02 22:39:40.764745 - 4.9
+2026-11-02 22:39:40.873723 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 5
+2026-11-02 22:39:40.874111 - 5.0
+2026-11-02 22:39:40.874459 - 5.9
+2026-11-02 22:39:42.645993 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 6
+2026-11-02 22:39:42.647000 - 6.0
+2026-11-02 22:39:42.647347 - 6.9
+2026-11-02 22:39:42.857329 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 7
+2026-11-02 22:39:42.858737 - 7.0
+2026-11-02 22:39:42.859543 - 7.9
+2026-11-02 22:40:33.968411 - processing 'Started getting info for the single track' 1
+2026-11-02 22:40:34.174603 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 22:40:34.175609 - 2.0
+2026-11-02 22:40:34.176251 - 2.9
+2026-11-02 22:40:34.276853 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 22:40:34.277557 - 3.0
+2026-11-02 22:40:34.277998 - 3.9
+2026-11-02 22:40:35.469401 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 22:40:35.469949 - 4.0
+2026-11-02 22:40:35.470622 - 4.9
+2026-11-02 22:40:35.685524 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 22:40:35.686234 - 5.0
+2026-11-02 22:40:35.687129 - 5.9
+2026-11-02 22:40:36.010701 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 22:40:36.011342 - 6.0
+2026-11-02 22:40:36.011899 - 6.9
+2026-11-02 22:40:36.119140 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 22:40:36.119523 - 7.0
+2026-11-02 22:40:36.119855 - 7.9
+2026-11-02 22:40:37.005288 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 22:40:37.005712 - 8.0
+2026-11-02 22:40:37.006071 - 8.9
+2026-11-02 22:40:37.897098 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 22:40:37.911178 - 9.0
+2026-11-02 22:40:37.911413 - 9.6
+2026-11-02 22:40:38.015611 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 22:40:38.015911 - 10.0
+2026-11-02 22:40:38.016421 - 10.10
+2026-11-02 22:40:38.125644 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 22:40:38.126144 - 11.0
+2026-11-02 22:40:38.126612 - 11.14
+2026-11-02 22:40:38.235381 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 12
+2026-11-02 22:40:38.342030 - processing 'Finished !!!' 13
+2026-11-02 22:40:38.342846 - 13.0
+2026-11-02 22:40:38.343571 - 13.8
+2026-11-02 22:51:29.958773 - processing 'Started getting info for the single track' 1
+2026-11-02 22:51:30.198454 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 22:51:30.199939 - 2.0
+2026-11-02 22:51:30.201206 - 2.9
+2026-11-02 22:51:30.312398 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 22:51:30.314982 - 3.0
+2026-11-02 22:51:30.317380 - 3.9
+2026-11-02 22:51:31.388150 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 22:51:31.388963 - 4.0
+2026-11-02 22:51:31.389469 - 4.9
+2026-11-02 22:51:31.597508 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 22:51:31.598256 - 5.0
+2026-11-02 22:51:31.598511 - 5.9
+2026-11-02 22:51:31.918649 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 22:51:31.919571 - 6.0
+2026-11-02 22:51:31.920249 - 6.9
+2026-11-02 22:51:32.033362 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 22:51:32.033704 - 7.0
+2026-11-02 22:51:32.033923 - 7.9
+2026-11-02 22:57:09.189003 - processing 'Started getting info for the single track' 1
+2026-11-02 22:57:09.396257 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 22:57:09.397166 - 2.0
+2026-11-02 22:57:09.397508 - 2.9
+2026-11-02 22:57:09.500270 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 22:57:09.501115 - 3.0
+2026-11-02 22:57:09.501496 - 3.9
+2026-11-02 22:57:10.555419 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 22:57:10.557132 - 4.0
+2026-11-02 22:57:10.558122 - 4.9
+2026-11-02 22:57:10.883087 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 22:57:10.883813 - 5.0
+2026-11-02 22:57:10.884112 - 5.9
+2026-11-02 22:57:11.101735 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 22:57:11.102996 - 6.0
+2026-11-02 22:57:11.103667 - 6.9
+2026-11-02 22:57:11.206845 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 22:57:11.207277 - 7.0
+2026-11-02 22:57:11.207472 - 7.9
+2026-11-02 22:57:12.080203 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 22:57:12.080839 - 8.0
+2026-11-02 22:57:12.081156 - 8.9
+2026-11-02 22:57:13.186866 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 22:57:13.187204 - 9.0
+2026-11-02 22:57:13.187405 - 9.6
+2026-11-02 22:57:13.297339 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 22:57:13.297591 - 10.0
+2026-11-02 22:57:13.298105 - 10.10
+2026-11-02 22:57:13.404796 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 22:57:13.405328 - 11.0
+2026-11-02 22:57:13.405606 - 11.14
+2026-11-02 22:57:13.514346 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 12
+2026-11-02 22:57:13.625063 - processing 'Finished !!!' 13
+2026-11-02 22:57:13.628105 - 13.0
+2026-11-02 22:57:13.629604 - 13.8
+2026-11-02 22:57:14.956693 - processing 'Started getting info for the single track' 1
+2026-11-02 22:57:15.058300 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 22:57:15.059475 - 2.0
+2026-11-02 22:57:15.060272 - 2.9
+2026-11-02 22:57:15.162974 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 22:57:15.164149 - 3.0
+2026-11-02 22:57:15.164385 - 3.9
+2026-11-02 22:57:16.147737 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 22:57:16.148597 - 4.0
+2026-11-02 22:57:16.148832 - 4.9
+2026-11-02 22:57:16.372373 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 22:57:16.372711 - 5.0
+2026-11-02 22:57:16.372894 - 5.9
+2026-11-02 22:57:16.693605 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 22:57:16.694364 - 6.0
+2026-11-02 22:57:16.694861 - 6.9
+2026-11-02 22:57:16.803541 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 22:57:16.804096 - 7.0
+2026-11-02 22:57:16.804515 - 7.9
+2026-11-02 22:57:17.684500 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 22:57:17.684765 - 8.0
+2026-11-02 22:57:17.684979 - 8.9
+2026-11-02 22:57:18.777346 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 22:57:18.777792 - 9.0
+2026-11-02 22:57:18.778479 - 9.6
+2026-11-02 22:57:18.885312 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 22:57:18.885604 - 10.0
+2026-11-02 22:57:18.886132 - 10.10
+2026-11-02 22:57:18.996269 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 22:57:18.997302 - 11.0
+2026-11-02 22:57:18.997992 - 11.14
+2026-11-02 22:57:19.104667 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 12
+2026-11-02 22:57:19.218125 - processing 'Finished !!!' 13
+2026-11-02 22:57:19.220113 - 13.0
+2026-11-02 22:57:19.221627 - 13.8
+2026-11-02 23:04:26.961610 - processing 'Started getting info for the single track' 1
+2026-11-02 23:04:27.172890 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 23:04:27.173862 - 2.0
+2026-11-02 23:04:27.174084 - 2.9
+2026-11-02 23:04:27.282541 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 23:04:27.283720 - 3.0
+2026-11-02 23:04:27.284868 - 3.9
+2026-11-02 23:04:28.358671 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 23:04:28.359741 - 4.0
+2026-11-02 23:04:28.360025 - 4.9
+2026-11-02 23:07:54.074834 - before disable
+2026-11-02 23:07:54.076037 - after disable
+2026-11-02 23:07:54.077600 - processing 'Started getting info for the single track' 1
+2026-11-02 23:07:54.282396 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 23:07:54.283079 - 2.0
+2026-11-02 23:07:54.283371 - 2.9
+2026-11-02 23:07:54.394106 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 23:07:54.394457 - 3.0
+2026-11-02 23:07:54.394751 - 3.9
+2026-11-02 23:07:55.482470 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 23:07:55.483052 - 4.0
+2026-11-02 23:07:55.483439 - 4.9
+2026-11-02 23:07:55.806059 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 23:07:55.806869 - 5.0
+2026-11-02 23:07:55.807365 - 5.9
+2026-11-02 23:07:56.128783 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 23:07:56.129588 - 6.0
+2026-11-02 23:07:56.130000 - 6.9
+2026-11-02 23:07:56.256068 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 23:07:56.256981 - 7.0
+2026-11-02 23:07:56.258073 - 7.9
+2026-11-02 23:07:57.352357 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 23:07:57.353170 - 8.0
+2026-11-02 23:07:57.353654 - 8.9
+2026-11-02 23:07:58.352898 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 23:07:58.390609 - 9.0
+2026-11-02 23:07:58.405910 - 9.6
+2026-11-02 23:07:58.513865 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 23:07:58.514861 - 10.0
+2026-11-02 23:07:58.515805 - 10.10
+2026-11-02 23:07:58.952540 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 23:07:58.953144 - 11.0
+2026-11-02 23:07:58.953918 - 11.14
+2026-11-02 23:07:59.059172 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 12
+2026-11-02 23:07:59.165467 - processing 'Finished !!!' 13
+2026-11-02 23:07:59.166334 - 13.0
+2026-11-02 23:07:59.167220 - 13.8
+2026-11-02 23:10:24.429384 - before disable
+2026-11-02 23:10:24.430402 - after disable
+2026-11-02 23:10:24.431425 - processing 'Started getting info for the single track' 1
+2026-11-02 23:10:24.639644 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 23:10:24.640060 - 2.0
+2026-11-02 23:10:24.640649 - 2.9
+2026-11-02 23:10:24.741389 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 23:10:24.742350 - 3.0
+2026-11-02 23:10:24.742899 - 3.9
+2026-11-02 23:10:25.802042 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 23:10:25.803981 - 4.0
+2026-11-02 23:10:25.805143 - 4.9
+2026-11-02 23:10:26.015962 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 23:10:26.016305 - 5.0
+2026-11-02 23:10:26.016775 - 5.9
+2026-11-02 23:10:26.436901 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 23:10:26.438083 - 6.0
+2026-11-02 23:10:26.439022 - 6.9
+2026-11-02 23:10:26.547852 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 23:10:26.548246 - 7.0
+2026-11-02 23:10:26.548622 - 7.9
+2026-11-02 23:10:27.382216 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 23:10:27.382995 - 8.0
+2026-11-02 23:10:27.383448 - 8.9
+2026-11-02 23:10:28.363822 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 23:10:28.364146 - 9.0
+2026-11-02 23:10:28.364340 - 9.6
+2026-11-02 23:13:27.894908 - on_download_click
+2026-11-02 23:13:27.895998 - before disable
+2026-11-02 23:13:27.896486 - after disable
+2026-11-02 23:14:10.932557 - on_download_click
+2026-11-02 23:14:10.933279 - before disable
+2026-11-02 23:14:10.933640 - after disable
+2026-11-02 23:17:06.493600 - on_download_click
+2026-11-02 23:17:06.494505 - before disable
+2026-11-02 23:17:06.494932 - after disable
+2026-11-02 23:17:06.495919 - after process_queue
+2026-11-02 23:17:06.636674 - processing 'Started getting info for the single track' 1
+2026-11-02 23:17:06.737806 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 23:17:06.738678 - 2.0
+2026-11-02 23:17:06.739161 - 2.9
+2026-11-02 23:17:06.845688 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 23:17:06.845970 - 3.0
+2026-11-02 23:17:06.846248 - 3.9
+2026-11-02 23:17:07.924999 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 23:17:07.925340 - 4.0
+2026-11-02 23:17:07.925521 - 4.9
+2026-11-02 23:17:08.135438 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 23:17:08.135831 - 5.0
+2026-11-02 23:17:08.136018 - 5.9
+2026-11-02 23:17:08.352281 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 23:17:08.353082 - 6.0
+2026-11-02 23:17:08.353695 - 6.9
+2026-11-02 23:17:08.459291 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 23:17:08.459578 - 7.0
+2026-11-02 23:17:08.459837 - 7.9
+2026-11-02 23:17:09.330184 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 23:17:09.330601 - 8.0
+2026-11-02 23:17:09.330790 - 8.9
+2026-11-02 23:17:10.347980 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 23:17:10.348576 - 9.0
+2026-11-02 23:17:10.348871 - 9.6
+2026-11-02 23:17:10.449549 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 23:17:10.450145 - 10.0
+2026-11-02 23:17:10.450723 - 10.10
+2026-11-02 23:17:10.563568 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 23:17:10.563851 - 11.0
+2026-11-02 23:17:10.564367 - 11.14
+2026-11-02 23:17:10.675656 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 12
+2026-11-02 23:17:10.783203 - processing 'Finished !!!' 13
+2026-11-02 23:17:10.783768 - 13.0
+2026-11-02 23:17:10.784117 - 13.8
+2026-11-02 23:17:13.371091 - on_download_click
+2026-11-02 23:17:13.371565 - before disable
+2026-11-02 23:17:13.372298 - after disable
+2026-11-02 23:17:13.373165 - after process_queue
+2026-11-02 23:17:13.482030 - processing 'Started getting info for the single track' 1
+2026-11-02 23:17:13.586203 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 23:17:13.586686 - 2.0
+2026-11-02 23:17:13.587471 - 2.9
+2026-11-02 23:17:13.689693 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 23:17:13.689961 - 3.0
+2026-11-02 23:17:13.690196 - 3.9
+2026-11-02 23:17:14.639258 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 23:17:14.639689 - 4.0
+2026-11-02 23:17:14.639996 - 4.9
+2026-11-02 23:17:14.959876 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 23:17:14.960479 - 5.0
+2026-11-02 23:17:14.960725 - 5.9
+2026-11-02 23:17:15.170155 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 23:17:15.171253 - 6.0
+2026-11-02 23:17:15.171953 - 6.9
+2026-11-02 23:17:15.273815 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 23:17:15.274106 - 7.0
+2026-11-02 23:17:15.274394 - 7.9
+2026-11-02 23:20:45.885367 - on_download_click
+2026-11-02 23:20:45.989505 - processing 'Started getting info for the single track' 1
+2026-11-02 23:20:46.093162 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 23:20:46.093427 - 2.0
+2026-11-02 23:20:46.094032 - 2.9
+2026-11-02 23:20:46.197894 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 23:20:46.198193 - 3.0
+2026-11-02 23:20:46.198797 - 3.9
+2026-11-02 23:20:47.397645 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 23:20:47.398516 - 4.0
+2026-11-02 23:20:47.399341 - 4.9
+2026-11-02 23:20:47.519037 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 23:20:47.520095 - 5.0
+2026-11-02 23:20:47.520422 - 5.9
+2026-11-02 23:20:47.853163 - processing '[youtube] ojFsmDqj9VI: Downloading player e784b7f5-main' 6
+2026-11-02 23:20:47.853476 - 6.0
+2026-11-02 23:20:47.854499 - 6.9
+2026-11-02 23:20:48.070909 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 23:20:48.071178 - 7.0
+2026-11-02 23:20:48.071422 - 7.9
+2026-11-02 23:20:48.831394 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 23:20:48.831767 - 8.0
+2026-11-02 23:20:48.832055 - 8.9
+2026-11-02 23:20:49.817511 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 23:20:49.817995 - 9.0
+2026-11-02 23:20:49.818432 - 9.6
+2026-11-02 23:20:49.918908 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 23:20:49.919283 - 10.0
+2026-11-02 23:20:49.919606 - 10.10
+2026-11-02 23:20:50.030597 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 23:20:50.031708 - 11.0
+2026-11-02 23:20:50.032801 - 11.14
+2026-11-02 23:20:50.139439 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 12
+2026-11-02 23:20:50.248692 - processing 'Finished !!!' 13
+2026-11-02 23:20:50.249035 - 13.0
+2026-11-02 23:20:50.249439 - 13.8
+2026-11-02 23:22:44.747442 - on_download_click
+2026-11-02 23:23:16.991993 - on_download_click
+2026-11-02 23:23:28.075808 - processing 'Started getting info for the single track' 1
+2026-11-02 23:23:28.177037 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 23:23:28.178571 - 2.0
+2026-11-02 23:23:28.179248 - 2.9
+2026-11-02 23:23:28.285281 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 23:23:28.287568 - 3.0
+2026-11-02 23:23:28.288936 - 3.9
+2026-11-02 23:23:29.464278 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 23:23:29.465369 - 4.0
+2026-11-02 23:23:29.465883 - 4.9
+2026-11-02 23:23:29.691526 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 23:23:29.692474 - 5.0
+2026-11-02 23:23:29.693032 - 5.9
+2026-11-02 23:23:30.122240 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 23:23:30.123311 - 6.0
+2026-11-02 23:23:30.124025 - 6.9
+2026-11-02 23:23:30.230935 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 23:23:30.231452 - 7.0
+2026-11-02 23:23:30.231709 - 7.9
+2026-11-02 23:23:30.996666 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 23:23:30.996941 - 8.0
+2026-11-02 23:23:30.997784 - 8.9
+2026-11-02 23:23:32.190138 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 23:23:32.190605 - 9.0
+2026-11-02 23:23:32.190972 - 9.6
+2026-11-02 23:23:32.300151 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 23:23:32.303000 - 10.0
+2026-11-02 23:23:32.303743 - 10.10
+2026-11-02 23:23:32.422598 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 23:23:32.422990 - 11.0
+2026-11-02 23:23:32.423154 - 11.14
+2026-11-02 23:23:32.534192 - processing 'file output to C:/Users/Jack/Desktop/Music/TESTTODELETE' 12
+2026-11-02 23:23:32.641169 - processing 'Finished !!!' 13
+2026-11-02 23:23:32.642581 - 13.0
+2026-11-02 23:23:32.643674 - 13.8
+2026-11-02 23:23:37.218484 - on_download_click
+2026-11-02 23:23:39.098144 - processing 'Started getting info for the single track' 1
+2026-11-02 23:23:39.199676 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 23:23:39.200515 - 2.0
+2026-11-02 23:23:39.200752 - 2.9
+2026-11-02 23:23:39.308492 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 23:23:39.309374 - 3.0
+2026-11-02 23:23:39.310209 - 3.9
+2026-11-02 23:23:40.067910 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 23:23:40.068360 - 4.0
+2026-11-02 23:23:40.068625 - 4.9
+2026-11-02 23:23:40.396765 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 23:23:40.398599 - 5.0
+2026-11-02 23:23:40.399650 - 5.9
+2026-11-02 23:23:40.723140 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 6
+2026-11-02 23:23:40.723408 - 6.0
+2026-11-02 23:23:40.723648 - 6.9
+2026-11-02 23:23:40.831135 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 23:23:40.831470 - 7.0
+2026-11-02 23:23:40.831698 - 7.9
+2026-11-02 23:23:41.686756 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 23:23:41.687479 - 8.0
+2026-11-02 23:23:41.688402 - 8.9
+2026-11-02 23:23:42.813704 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 23:23:42.815121 - 9.0
+2026-11-02 23:23:42.815294 - 9.6
+2026-11-02 23:23:43.139317 - processing '[download] Unable to open file: [Errno 13] Permission denied: '\\3 SECOND TIMER ??.webm.part'. Retrying (1/3)...' 10
+2026-11-02 23:23:43.139899 - 10.0
+2026-11-02 23:23:43.140285 - 10.10
+2026-11-02 23:23:43.247880 - processing '[download] Unable to open file: [Errno 13] Permission denied: '\\3 SECOND TIMER ??.webm.part'. Retrying (2/3)...' 11
+2026-11-02 23:23:43.248817 - 11.0
+2026-11-02 23:23:43.249049 - 11.10
+2026-11-02 23:23:43.358412 - processing '[download] Unable to open file: [Errno 13] Permission denied: '\\3 SECOND TIMER ??.webm.part'. Retrying (3/3)...' 12
+2026-11-02 23:23:43.359970 - 12.0
+2026-11-02 23:23:43.360476 - 12.10
+2026-11-02 23:28:22.274051 - on_download_click
+2026-11-02 23:28:22.379161 - processing 'Started getting info for the single track' 1
+2026-11-02 23:28:22.488401 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 2
+2026-11-02 23:28:22.488641 - 2.0
+2026-11-02 23:28:22.488914 - 2.9
+2026-11-02 23:28:22.592106 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 3
+2026-11-02 23:28:22.592885 - 3.0
+2026-11-02 23:28:22.593215 - 3.9
+2026-11-02 23:28:23.480197 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 4
+2026-11-02 23:28:23.480509 - 4.0
+2026-11-02 23:28:23.480754 - 4.9
+2026-11-02 23:28:23.690902 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 5
+2026-11-02 23:28:23.691756 - 5.0
+2026-11-02 23:28:23.692395 - 5.9
+2026-11-02 23:28:23.926722 - processing '[youtube] ojFsmDqj9VI: Downloading player 4efb8b2c-main' 6
+2026-11-02 23:28:23.926968 - 6.0
+2026-11-02 23:28:23.927269 - 6.9
+2026-11-02 23:28:24.144526 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 7
+2026-11-02 23:28:24.144780 - 7.0
+2026-11-02 23:28:24.145519 - 7.9
+2026-11-02 23:28:24.906119 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 8
+2026-11-02 23:28:24.906378 - 8.0
+2026-11-02 23:28:24.906631 - 8.9
+2026-11-02 23:28:26.132699 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 9
+2026-11-02 23:28:26.133240 - 9.0
+2026-11-02 23:28:26.133569 - 9.6
+2026-11-02 23:28:26.244279 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 10
+2026-11-02 23:28:26.244551 - 10.0
+2026-11-02 23:28:26.244841 - 10.10
+2026-11-02 23:28:26.366976 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 11
+2026-11-02 23:28:26.367252 - 11.0
+2026-11-02 23:28:26.367582 - 11.14
+2026-11-02 23:28:26.477968 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 12
+2026-11-02 23:28:26.587075 - processing 'Finished !!!' 13
+2026-11-02 23:28:26.588458 - 13.0
+2026-11-02 23:28:26.588673 - 13.8
+2026-11-02 23:28:38.931293 - on_download_click
+2026-11-02 23:28:38.931789 - single track and playlist were detected
+2026-11-02 23:28:38.933728 - after modal
+2026-11-02 23:28:40.179234 - processing 'Started getting info for the single track' 1
+2026-11-02 23:28:40.283699 - processing '[youtube:tab] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI&list=PLOg2MGjfKpDU' 2
+2026-11-02 23:28:40.284935 - 2.0
+2026-11-02 23:28:40.285762 - 2.13
+2026-11-02 23:28:40.389114 - processing '[youtube:tab] Downloading just the video ojFsmDqj9VI because of --no-playlist' 3
+2026-11-02 23:28:40.390919 - 3.0
+2026-11-02 23:28:40.391875 - 3.13
+2026-11-02 23:28:40.499194 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 4
+2026-11-02 23:28:40.501373 - 4.0
+2026-11-02 23:28:40.502415 - 4.9
+2026-11-02 23:28:40.608920 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 5
+2026-11-02 23:28:40.610275 - 5.0
+2026-11-02 23:28:40.611178 - 5.9
+2026-11-02 23:28:41.277540 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 6
+2026-11-02 23:28:41.278143 - 6.0
+2026-11-02 23:28:41.278900 - 6.9
+2026-11-02 23:28:41.500201 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 7
+2026-11-02 23:28:41.501267 - 7.0
+2026-11-02 23:28:41.502030 - 7.9
+2026-11-02 23:28:41.824029 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 8
+2026-11-02 23:28:41.824650 - 8.0
+2026-11-02 23:28:41.825354 - 8.9
+2026-11-02 23:28:41.930526 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 9
+2026-11-02 23:28:41.930990 - 9.0
+2026-11-02 23:28:41.931246 - 9.9
+2026-11-02 23:28:42.692281 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 10
+2026-11-02 23:28:42.692769 - 10.0
+2026-11-02 23:28:42.693325 - 10.9
+2026-11-02 23:28:43.788114 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 11
+2026-11-02 23:28:43.788444 - 11.0
+2026-11-02 23:28:43.788887 - 11.6
+2026-11-02 23:28:43.900016 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 12
+2026-11-02 23:28:43.900632 - 12.0
+2026-11-02 23:28:43.901322 - 12.10
+2026-11-02 23:28:44.008970 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 13
+2026-11-02 23:28:44.009661 - 13.0
+2026-11-02 23:28:44.010229 - 13.14
+2026-11-02 23:28:44.116998 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 14
+2026-11-02 23:28:44.227491 - processing 'Finished !!!' 15
+2026-11-02 23:28:44.229045 - 15.0
+2026-11-02 23:28:44.229670 - 15.8
+2026-11-02 23:28:45.903687 - after wait
+2026-11-02 23:29:08.206706 - on_download_click
+2026-11-02 23:29:08.207294 - single track and playlist were detected
+2026-11-02 23:29:08.208896 - after modal
+2026-11-02 23:29:09.138778 - after wait
+2026-11-02 23:29:09.243989 - processing 'Started getting info for the single track' 1
+2026-11-02 23:29:09.349813 - processing '[youtube:tab] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI&list=PLOg2MGjfKpDU' 2
+2026-11-02 23:29:09.350260 - 2.0
+2026-11-02 23:29:09.350500 - 2.13
+2026-11-02 23:29:09.454647 - processing '[youtube:tab] Downloading just the video ojFsmDqj9VI because of --no-playlist' 3
+2026-11-02 23:29:09.456443 - 3.0
+2026-11-02 23:29:09.457321 - 3.13
+2026-11-02 23:29:09.559300 - processing '[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI' 4
+2026-11-02 23:29:09.561378 - 4.0
+2026-11-02 23:29:09.562432 - 4.9
+2026-11-02 23:29:09.674441 - processing '[youtube] ojFsmDqj9VI: Downloading webpage' 5
+2026-11-02 23:29:09.676568 - 5.0
+2026-11-02 23:29:09.678046 - 5.9
+2026-11-02 23:29:10.540458 - processing '[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON' 6
+2026-11-02 23:29:10.542060 - 6.0
+2026-11-02 23:29:10.543046 - 6.9
+2026-11-02 23:29:10.758148 - processing '[youtube] ojFsmDqj9VI: Downloading visionos player API JSON' 7
+2026-11-02 23:29:10.760089 - 7.0
+2026-11-02 23:29:10.761129 - 7.9
+2026-11-02 23:29:11.073133 - processing '[youtube] ojFsmDqj9VI: Downloading player 11a45ffb-main' 8
+2026-11-02 23:29:11.073408 - 8.0
+2026-11-02 23:29:11.073949 - 8.9
+2026-11-02 23:29:11.288040 - processing '[youtube] [jsc:deno] Solving JS challenges using deno' 9
+2026-11-02 23:29:11.288380 - 9.0
+2026-11-02 23:29:11.288561 - 9.9
+2026-11-02 23:29:12.053124 - processing '[youtube] ojFsmDqj9VI: Downloading m3u8 information' 10
+2026-11-02 23:29:12.053529 - 10.0
+2026-11-02 23:29:12.053911 - 10.9
+2026-11-02 23:29:13.145387 - processing '[info] ojFsmDqj9VI: Downloading 1 format(s): 251' 11
+2026-11-02 23:29:13.145743 - 11.0
+2026-11-02 23:29:13.145972 - 11.6
+2026-11-02 23:29:13.251584 - processing '[download] C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3 has already been downloaded' 12
+2026-11-02 23:29:13.252448 - 12.0
+2026-11-02 23:29:13.252696 - 12.10
+2026-11-02 23:29:13.360581 - processing '[ExtractAudio] Not converting audio C:\Users\Jack\Desktop\Music\TESTTODELETE\3 SECOND TIMER ??.mp3; file is already in target format mp3' 13
+2026-11-02 23:29:13.361951 - 13.0
+2026-11-02 23:29:13.363233 - 13.14
+2026-11-02 23:29:13.469056 - processing 'file output to C:\Users\Jack\Desktop\Music\TESTTODELETE' 14
+2026-11-02 23:29:13.577486 - processing 'Finished !!!' 15
+2026-11-02 23:29:13.577765 - 15.0
+2026-11-02 23:29:13.578274 - 15.8
