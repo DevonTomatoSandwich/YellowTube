@@ -3,9 +3,9 @@ from PIL import Image, ImageTk
 
 
 class LoadingLabel(Label):
-    def __init__(self, master, **_config_args):
-        self.config_args = _config_args
-        if not "width" in _config_args or not "height" in _config_args:
+    def __init__(self, master, **config_args):
+        self.config_args = config_args
+        if not "width" in self.config_args or not "height" in self.config_args:
             raise ("LoadingLabel must have height and width!")
         im = Image.open("loading_spinner.gif")
         seq = []
@@ -21,7 +21,7 @@ class LoadingLabel(Label):
         self.delay = 40
         first = seq[0].convert("RGBA")
         first = first.resize(
-            (_config_args["width"], _config_args["height"]), Image.LANCZOS
+            (self.config_args["width"], self.config_args["height"]), Image.LANCZOS
         )
         self.frames = [ImageTk.PhotoImage(first)]
         Label.__init__(self, master, image=self.frames[0])
@@ -30,7 +30,7 @@ class LoadingLabel(Label):
             # temp.paste(image)
             frame = image.convert("RGBA")
             frame = frame.resize(
-                (_config_args["width"], _config_args["height"]), Image.LANCZOS
+                (self.config_args["width"], self.config_args["height"]), Image.LANCZOS
             )
             self.frames.append(ImageTk.PhotoImage(frame))
         self.idx = 0
