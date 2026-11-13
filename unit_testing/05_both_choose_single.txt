@@ -1,0 +1,24 @@
+Started getting info for the single track
+[youtube:tab] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI&list=PLOg2MGjfKpDU&index=1
+[youtube:tab] Downloading just the video ojFsmDqj9VI because of --no-playlist
+[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI
+[youtube] ojFsmDqj9VI: Downloading webpage
+[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON
+[youtube] ojFsmDqj9VI: Downloading visionos player API JSON
+[youtube] ojFsmDqj9VI: Downloading player a5c2aafe-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+[youtube] ojFsmDqj9VI: Downloading m3u8 information
+[info] ojFsmDqj9VI: Downloading 1 format(s): 251
+[download] Destination: <<<file_path_webm>>>
+[download]   0.8% of  128.59KiB at   29.28KiB/s ETA 00:04
+[download]   2.3% of  128.59KiB at   87.05KiB/s ETA 00:01
+[download]   5.4% of  128.59KiB at  202.18KiB/s ETA 00:00
+[download]  11.7% of  128.59KiB at  429.96KiB/s ETA 00:00
+[download]  24.1% of  128.59KiB at  152.36KiB/s ETA 00:00
+[download]  49.0% of  128.59KiB at  194.02KiB/s ETA 00:00
+[download]  98.8% of  128.59KiB at  262.12KiB/s ETA 00:00
+[download] 100.0% of  128.59KiB at  264.79KiB/s ETA 00:00
+[download] 100% of  128.59KiB in 00:00:02 at 45.64KiB/s
+[ExtractAudio] Destination: <<<file_path_mp3>>>
+Deleting original file <<<file_path_webm>>> (pass -k to keep)
+Finished !!!

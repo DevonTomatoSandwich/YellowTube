@@ -1,0 +1,12 @@
+To run with my custom unit tester 
+$ python unit_testing/myTester.py 
+
+To run tests individually:
+pytest -s unit_testing/output.py::test_01_not_youtube
+pytest -s unit_testing/output.py::test_02_not_single_or_playlist
+pytest -s unit_testing/output.py::test_03_single_only
+pytest -s unit_testing/output.py::test_05_both_choose_single
+pytest -s unit_testing/output.py::test_06_both_choose_playlist
+pytest -s unit_testing/output.py::test_07_private_single
+pytest -s unit_testing/output.py::test_08_private_playlist
+pytest -s unit_testing/output.py::test_09_playlist_with_private

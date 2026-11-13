@@ -1,28 +1,30 @@
 import tkinter as tk
 from tkinter import filedialog as fd
+import tkinter.font as tkFont
 from datetime import datetime
-from loading_label import LoadingLabel
+from enum import Enum
 import queue
 
-# todo better way to download classes like below?
+# Custom
 from DownloadThread import DownloadThread, AudioType
 from AudioChoiceModal import AudioChoiceModal
-import tkinter.font as tkFont
-from enum import Enum
+from loading_label import LoadingLabel
 
-# todo sort imports
+# todo last sort imports
 
 
 class App(tk.Tk):
-    def __init__(self):
+    def __init__(self, unit_test=None):
         super().__init__()
 
+        # Unit Testing
+        self.unit_test = unit_test
+
+        # Threading
+        self.thread = None  # todo necessary?
+
         # Fonts
-        self.headingFont = tkFont.Font(
-            family="Helvetica", size=16, weight=tkFont.BOLD, underline=1
-        )
         self.normalFont = tkFont.Font(family="Helvetica", size=12, weight=tkFont.NORMAL)
-        self.entryFont = tkFont.Font(family="Helvetica", size=10, weight=tkFont.NORMAL)
 
         # Setting window properties
         self.title("YellowTube Music Downloader :)")
@@ -46,28 +48,26 @@ class App(tk.Tk):
         )
         youtube_frame.pack(fill=tk.BOTH, side=tk.TOP)
 
-        # Youtube url label
-        youtubeLabel = tk.Label(
+        # Youtube url label todo this might not need to be a class var but entry should be
+        self.youtubeLabel = tk.Label(
             youtube_frame,
             text="YouTube Url:",
             font=self.normalFont,
             bg=self.background_color,
         )
-        youtubeLabel.pack(side=tk.LEFT, anchor="w")
+        self.youtubeLabel.pack(side=tk.LEFT)
 
         # Youtube url edit
-        entry_text = tk.StringVar()
+        # todo does youtubeEntry need to be a class var? we should get text from the entry_text when download clicked
+        self.entry_text = tk.StringVar()
         self.youtubeEntry = tk.Entry(
             youtube_frame,
-            width=200,
-            font=self.entryFont,
+            font=tkFont.Font(family="Helvetica", size=10, weight=tkFont.NORMAL),
             bg=self.background_color,
-            textvariable=entry_text,
+            textvariable=self.entry_text,
         )
-        self.youtubeEntry.pack(side=tk.LEFT, anchor="w", padx=5)
-        entry_text.set(
-            "https://www.youtube.com/watch?v=ojFsmDqj9VI&list=PLOg2MGjfKpDU"
-        )  # todo last set as blank
+        self.youtubeEntry.pack(side=tk.LEFT, padx=5, expand=True, fill=tk.X)
+        # self.entry_text.set() # todo last remove when not setting the url before starting
 
         # Download frame (including spinner)
         download_grid_frame = tk.Frame(
@@ -94,111 +94,160 @@ class App(tk.Tk):
         )
 
         # Output Frame (with Text and Scrollbar)
-        frame = tk.Frame(self, bg=self.background_color)
-        frame.pack(expand=True, fill="both")
+        output_frame = tk.Frame(self, bg=self.background_color)
+        output_frame.pack(expand=True, fill="both")
 
         # Output Text
-        self.text = tk.Text(frame, bg=self.background_color)
+        self.text = tk.Text(output_frame, bg=self.background_color)
         # Map for lines that start with a prefix to the highlight color
         self.highlights = {
             "[youtube]": "orange",
             "[youtube:tab]": "orange",
             "[info]": "grey",
             "[download]": "CadetBlue1",
-            "[ExtractAudio]": "DarkOrchid1",  # light purple
+            "[ExtractAudio]": "DarkOrchid1",  # Light purple
             "Finished": "green",
+            "ERROR:": "red",
+            "WARNING:": "red3",  # Duller red
         }
         for tag, background in self.highlights.items():
             self.text.tag_configure(tag, background=background, foreground="black")
         self.text.pack(side="left", fill="both", expand=True)
 
         # Output Scrollbar
-        scrollbar = tk.Scrollbar(frame, bg=self.background_color)
+        scrollbar = tk.Scrollbar(output_frame, bg=self.background_color)
         scrollbar.pack(side="right", fill="y")
         self.text["yscrollcommand"] = scrollbar.set
         scrollbar["command"] = self.text.yview
 
-        self.line_number = 0
+        # Override the close action
+        self.protocol("WM_DELETE_WINDOW", self.before_close)
 
-    def add_with_highlight(self, line, first_word):
-        """Add a highlight to this line for the first word
+    def highlight_first_word(self, line):
+        """Add a highlight to this line for the first word if the first
+           word is in self.highlights
 
         :param str line: All text in the line
-        :param str first_word: First word in the line
         """
-        start_pos = f"{self.line_number}.0"
-        log(start_pos)
-        end_pos = f"{self.line_number}.{len(first_word)}"
-        log(end_pos)
-        self.text.insert("end", f"{line}")
-        self.text.tag_add(first_word, start_pos, end_pos)
-
-    # todo sort
-
-    def addLine(self, line):
-        self.line_number += 1
-        log(f"processing '{line.rstrip()}' {self.line_number}")
 
         first_word = line.split(" ")[0]
-
-        if first_word in self.highlights:
-            self.add_with_highlight(line, first_word)
+        if first_word not in self.highlights:
             return
 
-        self.text.insert("end", f"{line}")
+        start_pos = f"{self.line_number}.0"
+        end_pos = f"{self.line_number}.{len(first_word)}"
+        self.text.tag_add(first_word, start_pos, end_pos)
+
+    # todo last sort methods in all files
+
+    def addLine(self, line):
+        """Takes the line and adds it to the text output. Handles carriage return.
+
+        :param str line: The line taken from the queue i.e. the stdout, before any formatting
+        """
+        log(line)
+        if len(line) > 0 and line[0] == "\r":
+            log("Carriage detected!")
+            # Carriage detected! this can happen for lines showing download progress
+            # Remove the carriage if at the front
+            line = line.lstrip()
+            # Delete everything on the current line
+            self.text.delete("end-1c linestart", "end-1c lineend")
+            # Then add the line as usual
+            self.append_to_text(line)
+            self.highlight_first_word(line)
+            # Note: Do not increase the line number
+        else:
+            # No carriage detected
+            self.append_to_text(line)
+            self.highlight_first_word(line)
+            self.line_number += 1
 
     def process_queue(self):
+        """Will try to get a lines from the queue (populated by stdout and stderr)
+        and add it to the output text. Calls itself recursively until the thread is
+        finished and the queue is empty
+        """
         try:
+            # Note: get_nowait() is preferred over get() as get_nowait will throw if empty. Also get waits for an item
             line = self.output_queue.get_nowait()
             self.addLine(line)
-            # text.insert("end", line)
-            # text.see("end")  # autoscroll
+            if "Unable to recognize playlist. Downloading just video" in line:
+                self.addLine(
+                    "WARNING: Possibly the playlist is private. If so, try making it public\n"
+                )  # todo does this double up ? is the last line also a warning?
+            # Immediately process the queue again if it it not empty
+            if not self.output_queue.empty():
+                self.process_queue()
         except queue.Empty:
-            if not self.myThread.is_alive():
-                return  # stop further processing of the queue
+            if not self.thread.is_alive():
+                return  # Stop further processing of the queue
         self.after(100, self.process_queue)
 
     def download(self, url, audio_type):
-        output_dir = fd.askdirectory(
-            title=f"Select the directory to download the {audio_type.name}"
-        )
-        # todo what if cancel
+        """Starts a new thread to download the mp3(s) given the url and
+        whether single or playlist. Starts a queue to listen to any stdout
+        produced by te thread.
+
+        :param str url: The youtube url
+        :param AudioType audio_type: Download as a single or playlist
+        """
+        if self.unit_test is not None:
+            output_dir = self.unit_test["output_dir"]
+        else:
+            output_dir = fd.askdirectory(
+                title=f"Select the directory to download the {audio_type.name}"
+            )
+        if output_dir == "":
+            return  # The file dialog was cancelled
 
         # Clear text output
         self.text.delete(1.0, tk.END)
-        self.line_number = 0
+        self.line_number = 1
+        # self.caret_position = 1.0 # todo remove all instances
 
         self.output_queue = (
             queue.Queue()
-        )  # todo read more on queue, should i destroy when done?
-        self.myThread = DownloadThread(self, url, output_dir, audio_type)
-        self.myThread.start()
+        )  # todo read more on queue, consider Queue.shutdown if app closed also quit  thread somehow
+        self.thread = DownloadThread(self, url, output_dir, audio_type)
+        self.thread.start()
         self.process_queue()
 
+    # todo these two functions are a bit redundant
     def download_single(self, url):
         self.download(url, AudioType.single)
 
     def download_playlist(self, url):
         self.download(url, AudioType.playlist)
 
-    def on_download_click(self):
-        log("on_download_click")
+    def append_to_text(self, line):
+        """Appends a line to the end of the output text
 
+        :param str line: The line to append
+        """
+        self.text.insert("end-1c", line)
+        self.text.see("end")  # Autoscroll to end
+
+    def on_download_click(self):
         url = self.youtubeEntry.get()
         url_type = self.get_url_type(url)
+        log(url_type)
         match url_type:
             case UrlType.single:
                 self.download_single(url)
             case UrlType.playlist:
                 self.download_playlist(url)
             case UrlType.single_and_playlist:
-                log("single track and playlist were detected")
-
-                modal = AudioChoiceModal(self, url)
-                log("after modal")
-                self.wait_window(modal)
-                log("after wait")
+                if self.unit_test is not None:
+                    if self.unit_test["is_single"]:
+                        self.download_single(url)
+                    else:
+                        self.download_playlist(url)
+                else:
+                    modal = AudioChoiceModal(self, url)
+                    self.wait_window(modal)
             case UrlType.not_youtube:
+                # todo using add line may be better here as it will highlight the first word
                 self.append_to_text(
                     "Error: Url was not detected as youtube, needs to contain 'www.youtube.com/'"
                 )
@@ -208,9 +257,14 @@ class App(tk.Tk):
                     "Tracks must have '/watch?v=', playlists must have either '/playlist?list=' or '&list='"
                 )
             case _:
-                self.append_to_text(f"Url type not accounted for {url_type}")
+                self.append_to_text(f"Url type '{url_type}' not accounted for")
 
     def get_url_type(self, url):
+        """Gets the url type to help with what to download / display to the user
+
+        :param str url: The youtube url
+        :return UrlType: Type to help with what to download / display to the user
+        """
         if not "www.youtube.com/" in url:
             return UrlType.not_youtube
         if "/watch?v=" in url:
@@ -221,17 +275,21 @@ class App(tk.Tk):
         elif "/playlist?list=" in url:
             return UrlType.playlist
         else:
-            UrlType.neither_single_nor_playlist
+            return UrlType.neither_single_nor_playlist
 
-    # todo use more
-    def append_to_text(self, message):
-        self.text.insert("end", message)
-        self.text.see("end")  # autoscroll to end
+    def before_close(self):
+        print("before close")
+        # todo kill thread if alive
+        self.destroy()
 
 
-def log(line):
+def log(message):
+    """Appends logs to a text file since stdout is redirected and print can be messy
+
+    :param str line: Any message
+    """
     with open("log.txt", "a", errors="replace") as file:
-        file.writelines([f"{datetime.now()} - {str(line)}\n"])
+        file.writelines([f"{datetime.now()} - {str(message)}\n"])
 
 
 class UrlType(Enum):

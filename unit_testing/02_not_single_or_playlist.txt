@@ -1,0 +1,1 @@
+Error: Url could not detect a track or playlist. Tracks must have '/watch?v=', playlists must have either '/playlist?list=' or '&list='

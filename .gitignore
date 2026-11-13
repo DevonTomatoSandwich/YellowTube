@@ -1,3 +1,5 @@
 junk
 __pycache__
 log.txt
+unit_testing/output/
+.pytest_cache

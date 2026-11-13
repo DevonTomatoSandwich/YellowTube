@@ -1,0 +1,22 @@
+Started getting info for the single track
+[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI
+[youtube] ojFsmDqj9VI: Downloading webpage
+[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON
+[youtube] ojFsmDqj9VI: Downloading visionos player API JSON
+[youtube] ojFsmDqj9VI: Downloading player a5c2aafe-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+[youtube] ojFsmDqj9VI: Downloading m3u8 information
+[info] ojFsmDqj9VI: Downloading 1 format(s): 251
+[download] Destination: <<<file_path_webm>>>
+[download]   0.8% of  128.59KiB at   30.99KiB/s ETA 00:04
+[download]   2.3% of  128.59KiB at   91.60KiB/s ETA 00:01
+[download]   5.4% of  128.59KiB at  212.58KiB/s ETA 00:00
+[download]  11.7% of  128.59KiB at  451.99KiB/s ETA 00:00
+[download]  24.1% of  128.59KiB at  154.51KiB/s ETA 00:00
+[download]  49.0% of  128.59KiB at  191.73KiB/s ETA 00:00
+[download]  98.8% of  128.59KiB at  262.09KiB/s ETA 00:00
+[download] 100.0% of  128.59KiB at  265.07KiB/s ETA 00:00
+[download] 100% of  128.59KiB in 00:00:01 at 112.81KiB/s
+[ExtractAudio] Destination: <<<file_path_mp3>>>
+Deleting original file <<<file_path_webm>>> (pass -k to keep)
+Finished !!!

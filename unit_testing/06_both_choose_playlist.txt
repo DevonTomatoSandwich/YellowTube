@@ -1,0 +1,47 @@
+Started getting info for the playlist track
+[youtube:tab] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI&list=PLOg2MGjfKpDU&index=1
+[youtube:tab] Downloading playlist PLOg2MGjfKpDU - add --no-playlist to download just the video ojFsmDqj9VI
+[youtube:tab] PLOg2MGjfKpDU: Downloading webpage
+[youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLOg2MGjfKpDU
+[youtube:tab] PLOg2MGjfKpDU: Downloading webpage
+[youtube:tab] PLOg2MGjfKpDU: Redownloading playlist API JSON with unavailable videos
+[download] Downloading playlist: YellowTube all public
+[youtube:tab] PLOg2MGjfKpDU page 1: Downloading API JSON
+[youtube:tab] Playlist YellowTube all public: Downloading 2 items of 2
+[download] Downloading item 1 of 2
+[youtube] Extracting URL: https://www.youtube.com/watch?v=ojFsmDqj9VI
+[youtube] ojFsmDqj9VI: Downloading webpage
+[youtube] ojFsmDqj9VI: Downloading tv samsung player API JSON
+[youtube] ojFsmDqj9VI: Downloading visionos player API JSON
+[youtube] ojFsmDqj9VI: Downloading player a5c2aafe-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+[youtube] ojFsmDqj9VI: Downloading m3u8 information
+[info] ojFsmDqj9VI: Downloading 1 format(s): 251
+[info] Downloading video thumbnail 41 ...
+[info] Writing video thumbnail 41 to: <<<file_path_webp1>>>
+[download] Destination: <<<file_path_webm1>>>
+[download] 100% of  128.59KiB in 00:00:00 at 133.88KiB/s 
+[ExtractAudio] Destination: <<<file_path_mp31>>>
+Deleting original file <<<file_path_webm1>>> (pass -k to keep)
+[Metadata] Adding metadata to "<<<file_path_mp31>>>"
+[ThumbnailsConvertor] Converting thumbnail "<<<file_path_webp1>>>" to png
+[EmbedThumbnail] ffmpeg: Adding thumbnail to "<<<file_path_mp31>>>"
+[download] Downloading item 2 of 2
+[youtube] Extracting URL: https://www.youtube.com/watch?v=phkhb7XbhWI
+[youtube] phkhb7XbhWI: Downloading webpage
+[youtube] phkhb7XbhWI: Downloading tv samsung player API JSON
+[youtube] phkhb7XbhWI: Downloading visionos player API JSON
+[youtube] [jsc:deno] Solving JS challenges using deno
+[youtube] phkhb7XbhWI: Downloading m3u8 information
+[info] phkhb7XbhWI: Downloading 1 format(s): 251
+[info] Downloading video thumbnail 41 ...
+[info] Writing video thumbnail 41 to: <<<file_path_webp2>>>
+[download] Destination: <<<file_path_webm2>>>
+[download] 100% of   62.27KiB in 00:00:00 at 68.14KiB/s  
+[ExtractAudio] Destination: <<<file_path_mp32>>>
+Deleting original file <<<file_path_webm2>>> (pass -k to keep)
+[Metadata] Adding metadata to "<<<file_path_mp32>>>"
+[ThumbnailsConvertor] Converting thumbnail "<<<file_path_webp2>>>" to png
+[EmbedThumbnail] ffmpeg: Adding thumbnail to "<<<file_path_mp32>>>"
+[download] Finished downloading playlist: YellowTube all public
+Finished !!!

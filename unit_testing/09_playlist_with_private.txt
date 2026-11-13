@@ -1,0 +1,34 @@
+Started getting info for the playlist track
+[youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLEt4MMF2u0CE
+[youtube:tab] PLEt4MMF2u0CE: Downloading webpage
+WARNING: [youtube:tab] YouTube said: INFO - 1 unavailable video is hidden
+[youtube:tab] PLEt4MMF2u0CE: Redownloading playlist API JSON with unavailable videos
+[download] Downloading playlist: YellowTube 1 private
+[youtube:tab] PLEt4MMF2u0CE page 1: Downloading API JSON
+[youtube:tab] Playlist YellowTube 1 private: Downloading 2 items of 2
+[download] Downloading item 1 of 2
+[youtube] Extracting URL: https://www.youtube.com/watch?v=3ZNLxu1RHXc
+[youtube] 3ZNLxu1RHXc: Downloading webpage
+[youtube] 3ZNLxu1RHXc: Downloading tv samsung player API JSON
+[youtube] 3ZNLxu1RHXc: Downloading visionos player API JSON
+ERROR: [youtube] 3ZNLxu1RHXc: Private video. If the owner of this video has granted you access, please sign in. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+[download] Downloading item 2 of 2
+[youtube] Extracting URL: https://www.youtube.com/watch?v=fxqE27gIZcc
+[youtube] fxqE27gIZcc: Downloading webpage
+[youtube] fxqE27gIZcc: Downloading tv samsung player API JSON
+[youtube] fxqE27gIZcc: Downloading visionos player API JSON
+[youtube] fxqE27gIZcc: Downloading player a5c2aafe-main
+[youtube] [jsc:deno] Solving JS challenges using deno
+[youtube] fxqE27gIZcc: Downloading m3u8 information
+[info] fxqE27gIZcc: Downloading 1 format(s): 251
+[info] Downloading video thumbnail 41 ...
+[info] Writing video thumbnail 41 to: <<<file_path_webp>>>
+[download] Destination: <<<file_path_webm>>>
+[download] 100% of   19.04KiB in 00:00:00 at 24.00KiB/s  
+[ExtractAudio] Destination: <<<file_path_mp3>>>
+Deleting original file <<<file_path_webm>>> (pass -k to keep)
+[Metadata] Adding metadata to "<<<file_path_mp3>>>"
+[ThumbnailsConvertor] Converting thumbnail "<<<file_path_webp>>>" to png
+[EmbedThumbnail] ffmpeg: Adding thumbnail to "<<<file_path_mp3>>>"
+[download] Finished downloading playlist: YellowTube 1 private
+Finished !!!
