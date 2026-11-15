@@ -7,9 +7,8 @@ from yt_dlp import YoutubeDL
 # Custom
 from ydl_options import *
 
-# todo stop download if app exited
 
-
+# todo medium threading.Thread might be easier to use here like https://stackoverflow.com/a/73113311/9713633
 class DownloadThread(Thread):
     def __init__(self, app, url, output_dir, audio_type):
         super().__init__()
@@ -33,9 +32,11 @@ class DownloadThread(Thread):
         # Show loading spinner
         self.app.download_spinner.grid(row=0, column=2, sticky=tk.EW)
 
+        # todo medium you may not need to redirect stdout and stderr see https://github.com/yt-dlp/yt-dlp#adding-logger-and-progress-hook
+        # todo medium if you do need these 2 lines below (do above to-do first) maybe you just need stdout and set params['logtostderr']=true https://github.com/yt-dlp/yt-dlp/blob/master/yt_dlp/YoutubeDL.py#L664
         old_stdout = sys.stdout
         old_stderr = sys.stderr
-        # todo could you make 1 redirect object instead?
+        # todo easy could you make 1 redirect object instead?
         sys.stdout = Redirect(self.app.output_queue)
         sys.stderr = Redirect(self.app.output_queue)
 
@@ -49,6 +50,7 @@ class DownloadThread(Thread):
 
             self.app.output_queue.put(f"Finished !!!")
         except Exception as e:
+            self.app.log(f"YellowTube caught exception in ydl download {e}")
             pass  # Errors will be redirected using Redirect
 
         sys.stdout = old_stdout

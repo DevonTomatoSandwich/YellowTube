@@ -2,7 +2,7 @@ from tkinter import *
 from PIL import Image, ImageTk
 
 
-# todo acknowledge and tidy
+# todo easy acknowledge and tidy
 class LoadingLabel(Label):
     def __init__(self, master, **config_args):
         self.config_args = config_args
@@ -37,7 +37,7 @@ class LoadingLabel(Label):
                 )
                 self.frames.append(ImageTk.PhotoImage(frame))
             self.idx = 0
-            # todo why have return type self.cancel?
+            # todo easy why have return type self.cancel?
             self.cancel = self.after(self.delay, self.play)
 
     def play(self):

@@ -8,9 +8,10 @@ import queue
 # Custom
 from DownloadThread import DownloadThread, AudioType
 from AudioChoiceModal import AudioChoiceModal
+from CancelChoiceModal import CancelChoiceModal
 from loading_label import LoadingLabel
 
-# todo last sort imports
+# todo last sort imports and methods in all files
 
 
 class App(tk.Tk):
@@ -21,7 +22,7 @@ class App(tk.Tk):
         self.unit_test = unit_test
 
         # Threading
-        self.thread = None  # todo necessary?
+        self.thread = None  # todo easy necessary?
 
         # Fonts
         self.normalFont = tkFont.Font(family="Helvetica", size=12, weight=tkFont.NORMAL)
@@ -48,7 +49,7 @@ class App(tk.Tk):
         )
         youtube_frame.pack(fill=tk.BOTH, side=tk.TOP)
 
-        # Youtube url label todo this might not need to be a class var but entry should be
+        # Youtube url label todo easy this might not need to be a class var but entry should be
         self.youtubeLabel = tk.Label(
             youtube_frame,
             text="YouTube Url:",
@@ -58,7 +59,7 @@ class App(tk.Tk):
         self.youtubeLabel.pack(side=tk.LEFT)
 
         # Youtube url edit
-        # todo does youtubeEntry need to be a class var? we should get text from the entry_text when download clicked
+        # todo easy does youtubeEntry need to be a class var? we should get text from the entry_text when download clicked
         self.entry_text = tk.StringVar()
         self.youtubeEntry = tk.Entry(
             youtube_frame,
@@ -138,16 +139,14 @@ class App(tk.Tk):
         end_pos = f"{self.line_number}.{len(first_word)}"
         self.text.tag_add(first_word, start_pos, end_pos)
 
-    # todo last sort methods in all files
-
     def addLine(self, line):
         """Takes the line and adds it to the text output. Handles carriage return.
 
         :param str line: The line taken from the queue i.e. the stdout, before any formatting
         """
-        log(line)
+        self.log(line)
         if len(line) > 0 and line[0] == "\r":
-            log("Carriage detected!")
+            self.log("Carriage detected!")
             # Carriage detected! this can happen for lines showing download progress
             # Remove the carriage if at the front
             line = line.lstrip()
@@ -175,7 +174,7 @@ class App(tk.Tk):
             if "Unable to recognize playlist. Downloading just video" in line:
                 self.addLine(
                     "WARNING: Possibly the playlist is private. If so, try making it public\n"
-                )  # todo does this double up ? is the last line also a warning?
+                )  # todo easy does this double up ? is the last line also a warning?
             # Immediately process the queue again if it it not empty
             if not self.output_queue.empty():
                 self.process_queue()
@@ -204,16 +203,16 @@ class App(tk.Tk):
         # Clear text output
         self.text.delete(1.0, tk.END)
         self.line_number = 1
-        # self.caret_position = 1.0 # todo remove all instances
+        # self.caret_position = 1.0 # todo easy remove all instances
 
         self.output_queue = (
             queue.Queue()
-        )  # todo read more on queue, consider Queue.shutdown if app closed also quit  thread somehow
+        )  # todo medium read more on queue, consider Queue.shutdown if app closed also quit  thread somehow
         self.thread = DownloadThread(self, url, output_dir, audio_type)
         self.thread.start()
         self.process_queue()
 
-    # todo these two functions are a bit redundant
+    # todo easy these two functions are a bit redundant
     def download_single(self, url):
         self.download(url, AudioType.single)
 
@@ -231,7 +230,7 @@ class App(tk.Tk):
     def on_download_click(self):
         url = self.youtubeEntry.get()
         url_type = self.get_url_type(url)
-        log(url_type)
+        self.log(url_type)
         match url_type:
             case UrlType.single:
                 self.download_single(url)
@@ -247,7 +246,7 @@ class App(tk.Tk):
                     modal = AudioChoiceModal(self, url)
                     self.wait_window(modal)
             case UrlType.not_youtube:
-                # todo using add line may be better here as it will highlight the first word
+                # todo easy using add line may be better here as it will highlight the first word
                 self.append_to_text(
                     "Error: Url was not detected as youtube, needs to contain 'www.youtube.com/'"
                 )
@@ -278,18 +277,19 @@ class App(tk.Tk):
             return UrlType.neither_single_nor_playlist
 
     def before_close(self):
-        print("before close")
-        # todo kill thread if alive
-        self.destroy()
+        if self.thread is not None and self.thread.is_alive():
+            # Something is still downloading, ask the user if they want to quit
+            CancelChoiceModal(self)
+        else:
+            self.destroy()
 
+    def log(self, message):
+        """Appends logs to a text file since stdout is redirected and print can be messy
 
-def log(message):
-    """Appends logs to a text file since stdout is redirected and print can be messy
-
-    :param str line: Any message
-    """
-    with open("log.txt", "a", errors="replace") as file:
-        file.writelines([f"{datetime.now()} - {str(message)}\n"])
+        :param str line: Any message
+        """
+        with open("log.txt", "a", errors="replace") as file:
+            file.writelines([f"{datetime.now()} - {str(message)}\n"])
 
 
 class UrlType(Enum):

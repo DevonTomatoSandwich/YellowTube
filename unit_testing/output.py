@@ -8,7 +8,7 @@ import tkinter as tk
 # import queue
 import datetime
 
-# todo tidy docstring info below and add to readme how to unit test and why. should we keep pytest.toml
+# todo medium tidy docstring info below and add to readme how to unit test and why. should we keep pytest.toml
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from app import App
@@ -20,7 +20,6 @@ $ pytest -s unit_testing/output.py
 
 note -s is for logging the print statements
 
-todo remove toml in root dir?
 """
 
 output_folder_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
@@ -154,7 +153,7 @@ def test_07_private_single():
     )
 
 
-# todo this displays finished at the end it does not need to
+# todo easy this displays finished at the end it does not need to
 # also why is there a warning and an error
 def test_08_private_playlist():
     """

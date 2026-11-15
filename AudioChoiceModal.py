@@ -4,7 +4,9 @@ import tkinter as tk
 # Modal to decide if single/playlist
 class AudioChoiceModal(tk.Toplevel):
     def __init__(self, app: tk.Tk, url, *args):
-        tk.Toplevel.__init__(self, app, *args)
+        tk.Toplevel.__init__(
+            self, app, *args
+        )  # todo easy why is app in the base constructor?
         self.app = app
         self.url = url
         self.title("Download Type")
@@ -57,7 +59,7 @@ class AudioChoiceModal(tk.Toplevel):
 
     def handle_single_click(self):
         self.destroy()
-        self.update()  # todo why update? and below
+        self.update()  # todo easy why update? and below
         self.app.download_single(self.url)
 
     def handle_playlist_click(self):
