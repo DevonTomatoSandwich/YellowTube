@@ -6,10 +6,10 @@ from enum import Enum
 import queue
 
 # Custom
-from DownloadThread import DownloadThread, AudioType
-from AudioChoiceModal import AudioChoiceModal
-from CancelChoiceModal import CancelChoiceModal
-from loading_label import GifLabel
+from download_thread import DownloadThread, AudioType
+from audio_choice_modal import AudioChoiceModal
+from cancel_choice_modal import CancelChoiceModal
+from gif_label import GifLabel
 
 # todo last sort imports and methods in all files
 
@@ -93,10 +93,10 @@ class App(tk.Tk):
         # Bind 'Enter' key to same function as download button
         self.bind("<Return>", lambda e: self.on_download_click())
 
-        # Download Spinner
-        self.download_spinner = GifLabel(
+        # Loading gif
+        self.loading_gif = GifLabel(
             download_grid_frame,
-            "loading_spinner.gif",
+            "loading.gif",
             width=30,
             height=30,
             bg=self.background_color,

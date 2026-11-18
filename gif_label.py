@@ -3,8 +3,6 @@ from PIL import Image
 from PIL.ImageTk import PhotoImage
 
 
-# todo easy rename modules with better casing in a later commit
-
 class GifLabel(Label):
     """
     Originally taken from https://blog.pythonlibrary.org/2023/12/05/viewing-an-animated-gif-with-python/
@@ -23,8 +21,7 @@ class GifLabel(Label):
      - MODIFY add resize method for each frame
      - MODIFY cancel id removed as not used with after_cancel
      - ADD start/stop methods as play was ALWAYS running even when unpacked
-     - MODIFY play function name to draw as more appropriate 
-
+     - MODIFY play function name to draw as more appropriate
     """
 
     def __init__(self, master, file_name_and_ext, **config_args):
