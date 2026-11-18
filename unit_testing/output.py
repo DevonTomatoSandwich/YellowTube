@@ -153,8 +153,6 @@ def test_07_private_single():
     )
 
 
-# todo easy this displays finished at the end it does not need to
-# also why is there a warning and an error
 def test_08_private_playlist():
     """
     Attempts to download a private playlist from my channel
@@ -191,7 +189,6 @@ def test_09_playlist_with_private():
     )
 
 
-# class TestStringMethods(unittest.TestCase):
 def common_test(
     url,
     expected_file_name,
@@ -324,12 +321,15 @@ def common_test(
     expected_lines = [e for e in expected_lines if not e.startswith("[download] 100")]
     actual_lines = [e for e in actual_lines if not e.startswith("[download] 100")]
 
+    # Note: Below uses app.log instead of print as print has issues with emojis.
+    # sys.stdout.reconfigure(encoding='utf-8') usually works but causing 404 here
+    # todo medium probably not an issue since stdout not captured in subprocess anymore
     print("expected lines")
     for i, l in enumerate(expected_lines):
-        print(i, f"'{l}'")
+        app.log(f"'{i}, {l}'")
     print("actual lines")
     for i, l in enumerate(actual_lines):
-        print(i, f"'{l}'")
+        app.log(f"'{i}, {l}'")
 
     assert len(expected_lines) == len(actual_lines), "output line lengths differ"
     for i in range(len(expected_lines)):

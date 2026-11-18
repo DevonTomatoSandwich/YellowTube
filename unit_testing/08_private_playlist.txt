@@ -2,5 +2,6 @@ Started getting info for the playlist track
 [youtube:tab] Extracting URL: https://www.youtube.com/playlist?list=PLIeEcFsTeKOk
 [youtube:tab] PLIeEcFsTeKOk: Downloading webpage
 WARNING: [youtube:tab] YouTube said: The playlist does not exist.
+WARNING: Possibly the playlist is private. If so and you own the playlist, try making it public
 ERROR: [youtube:tab] PLIeEcFsTeKOk: YouTube said: The playlist does not exist.
 Finished !!!

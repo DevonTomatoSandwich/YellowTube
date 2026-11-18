@@ -12,11 +12,10 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 tests_count = 0
 tests_passed = 0
-tests_failed = 0
 
 
 def list_files_recursive(path="."):
-    global tests_count, tests_passed, tests_failed
+    global tests_count, tests_passed
     for entry in os.listdir(path):
         full_path = os.path.join(path, entry)
         # print(f"full_path = {full_path}")
@@ -33,10 +32,6 @@ def list_files_recursive(path="."):
                     file_name_no_ext, full_path
                 )
 
-                # print(f"full_path='{full_path}'")
-                # print(f"file_name_no_ext='{file_name_no_ext}'")
-                # print(f"my test detected")
-
                 # creates a new module based on spec
                 foo = importlib.util.module_from_spec(spec)
 
@@ -44,28 +39,24 @@ def list_files_recursive(path="."):
                 # when a module is imported or reloaded.
                 spec.loader.exec_module(foo)
 
-                #
                 functions_list = getmembers(foo, isfunction)
-                # print(f"len functions_list={len(functions_list)}")
                 for name, type in functions_list:
                     if name.startswith("test_"):
                         tests_count += 1
-                        try:
-                            print(f"Found test '{foo.__name__}.{name}'")
+                        print(f"Found test '{foo.__name__}.{name}'")
 
-                            # runs the individual test method in its own process
-                            # because pytest/tkinter is messing up when tests run together
-                            subprocess.run(["pytest", "-s", f"{full_path}::{name}"])
-
-                            tests_passed += 1
-                            print(Fore.GREEN + "passed")
-                            print(Style.RESET_ALL, end="")
-                            # test_01()
-                        except Exception as e:
-                            tests_failed += 1
+                        # runs the individual test method in its own process
+                        # because pytest/tkinter is messing up when tests run together
+                        result = subprocess.run(["pytest", f"{full_path}::{name}"])
+                        if result.returncode == 1:
+                            # An error was detected
                             print(Fore.RED + "failed")
                             print(Style.RESET_ALL, end="")
-                            print(e)
+                        else:
+                            # No errors
+                            print(Fore.GREEN + "passed")
+                            print(Style.RESET_ALL, end="")
+                            tests_passed += 1
 
 
 # Only search for test_ methods in files in the folder of this file

@@ -9,7 +9,7 @@ import queue
 from DownloadThread import DownloadThread, AudioType
 from AudioChoiceModal import AudioChoiceModal
 from CancelChoiceModal import CancelChoiceModal
-from loading_label import LoadingLabel
+from loading_label import GifLabel
 
 # todo last sort imports and methods in all files
 
@@ -22,13 +22,15 @@ class App(tk.Tk):
         self.unit_test = unit_test
 
         # Threading
-        self.thread = None  # todo easy necessary?
+        # Note: Needed in case we close the app with no thread started
+        self.thread = None
 
         # Fonts
         self.normalFont = tkFont.Font(family="Helvetica", size=12, weight=tkFont.NORMAL)
 
         # Setting window properties
         self.title("YellowTube Music Downloader :)")
+        self.iconbitmap("resources/icon.ico")
         self.background_color = "yellow2"
         self.configure(background=self.background_color)
 
@@ -49,25 +51,25 @@ class App(tk.Tk):
         )
         youtube_frame.pack(fill=tk.BOTH, side=tk.TOP)
 
-        # Youtube url label todo easy this might not need to be a class var but entry should be
-        self.youtubeLabel = tk.Label(
+        # Youtube url label
+        tk.Label(
             youtube_frame,
             text="YouTube Url:",
             font=self.normalFont,
             bg=self.background_color,
-        )
-        self.youtubeLabel.pack(side=tk.LEFT)
+        ).pack(side=tk.LEFT)
 
         # Youtube url edit
-        # todo easy does youtubeEntry need to be a class var? we should get text from the entry_text when download clicked
         self.entry_text = tk.StringVar()
-        self.youtubeEntry = tk.Entry(
+        youtube_entry = tk.Entry(
             youtube_frame,
             font=tkFont.Font(family="Helvetica", size=10, weight=tkFont.NORMAL),
             bg=self.background_color,
             textvariable=self.entry_text,
         )
-        self.youtubeEntry.pack(side=tk.LEFT, padx=5, expand=True, fill=tk.X)
+        youtube_entry.pack(side=tk.LEFT, padx=5, expand=True, fill=tk.X)
+        # Set the keyboard focus to the entry when app starts
+        youtube_entry.focus()
         # self.entry_text.set() # todo last remove when not setting the url before starting
 
         # Download frame (including spinner)
@@ -88,10 +90,16 @@ class App(tk.Tk):
             bg=self.background_color,
         )
         self.download_button.grid(row=0, column=1, sticky=tk.NSEW)
+        # Bind 'Enter' key to same function as download button
+        self.bind("<Return>", lambda e: self.on_download_click())
 
         # Download Spinner
-        self.download_spinner = LoadingLabel(
-            download_grid_frame, width=30, height=30, bg=self.background_color
+        self.download_spinner = GifLabel(
+            download_grid_frame,
+            "loading_spinner.gif",
+            width=30,
+            height=30,
+            bg=self.background_color,
         )
 
         # Output Frame (with Text and Scrollbar)
@@ -114,6 +122,10 @@ class App(tk.Tk):
         for tag, background in self.highlights.items():
             self.text.tag_configure(tag, background=background, foreground="black")
         self.text.pack(side="left", fill="both", expand=True)
+
+        # Initialize the line number
+        # Note: Initialization needed here in case not downloading
+        self.line_number = 1
 
         # Output Scrollbar
         scrollbar = tk.Scrollbar(output_frame, bg=self.background_color)
@@ -171,10 +183,22 @@ class App(tk.Tk):
             # Note: get_nowait() is preferred over get() as get_nowait will throw if empty. Also get waits for an item
             line = self.output_queue.get_nowait()
             self.addLine(line)
-            if "Unable to recognize playlist. Downloading just video" in line:
+
+            # Add a line if there is a privacy issue for further help
+            possible_privacy_phrases = [
+                "Unable to recognize playlist. Downloading just video",  # Possible if private playlist where the public video is in the url
+                "[youtube:tab] YouTube said: The playlist does not exist.",  # For private playlist
+            ]
+            if any(phrase in line for phrase in possible_privacy_phrases):
                 self.addLine(
-                    "WARNING: Possibly the playlist is private. If so, try making it public\n"
-                )  # todo easy does this double up ? is the last line also a warning?
+                    "WARNING: Possibly the playlist is private. If so and you own the playlist, try making it public\n"
+                )
+            elif "Private video. If the owner of this video has granted" in line:
+                # For private single
+                self.addLine(
+                    "WARNING: Possibly the video is private. If so and you own the video, try making it public\n"
+                )
+
             # Immediately process the queue again if it it not empty
             if not self.output_queue.empty():
                 self.process_queue()
@@ -203,7 +227,6 @@ class App(tk.Tk):
         # Clear text output
         self.text.delete(1.0, tk.END)
         self.line_number = 1
-        # self.caret_position = 1.0 # todo easy remove all instances
 
         self.output_queue = (
             queue.Queue()
@@ -212,7 +235,6 @@ class App(tk.Tk):
         self.thread.start()
         self.process_queue()
 
-    # todo easy these two functions are a bit redundant
     def download_single(self, url):
         self.download(url, AudioType.single)
 
@@ -228,7 +250,7 @@ class App(tk.Tk):
         self.text.see("end")  # Autoscroll to end
 
     def on_download_click(self):
-        url = self.youtubeEntry.get()
+        url = self.entry_text.get()
         url_type = self.get_url_type(url)
         self.log(url_type)
         match url_type:
@@ -246,17 +268,16 @@ class App(tk.Tk):
                     modal = AudioChoiceModal(self, url)
                     self.wait_window(modal)
             case UrlType.not_youtube:
-                # todo easy using add line may be better here as it will highlight the first word
-                self.append_to_text(
-                    "Error: Url was not detected as youtube, needs to contain 'www.youtube.com/'"
+                self.addLine(
+                    "ERROR: Url was not detected as youtube, needs to contain 'www.youtube.com/'"
                 )
             case UrlType.neither_single_nor_playlist:
-                self.append_to_text(
-                    "Error: Url could not detect a track or playlist. "
+                self.addLine(
+                    "ERROR: Url could not detect a track or playlist. "
                     "Tracks must have '/watch?v=', playlists must have either '/playlist?list=' or '&list='"
                 )
             case _:
-                self.append_to_text(f"Url type '{url_type}' not accounted for")
+                self.addLine(f"ERROR: Url type '{url_type}' not accounted for")
 
     def get_url_type(self, url):
         """Gets the url type to help with what to download / display to the user

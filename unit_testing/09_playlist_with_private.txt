@@ -12,6 +12,7 @@ WARNING: [youtube:tab] YouTube said: INFO - 1 unavailable video is hidden
 [youtube] 3ZNLxu1RHXc: Downloading tv samsung player API JSON
 [youtube] 3ZNLxu1RHXc: Downloading visionos player API JSON
 ERROR: [youtube] 3ZNLxu1RHXc: Private video. If the owner of this video has granted you access, please sign in. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies
+WARNING: Possibly the video is private. If so and you own the video, try making it public
 [download] Downloading item 2 of 2
 [youtube] Extracting URL: https://www.youtube.com/watch?v=fxqE27gIZcc
 [youtube] fxqE27gIZcc: Downloading webpage

@@ -30,15 +30,16 @@ class DownloadThread(Thread):
         self.app.download_button.config(state=tk.DISABLED)
 
         # Show loading spinner
+        self.app.download_spinner.start()
         self.app.download_spinner.grid(row=0, column=2, sticky=tk.EW)
 
         # todo medium you may not need to redirect stdout and stderr see https://github.com/yt-dlp/yt-dlp#adding-logger-and-progress-hook
         # todo medium if you do need these 2 lines below (do above to-do first) maybe you just need stdout and set params['logtostderr']=true https://github.com/yt-dlp/yt-dlp/blob/master/yt_dlp/YoutubeDL.py#L664
         old_stdout = sys.stdout
         old_stderr = sys.stderr
-        # todo easy could you make 1 redirect object instead?
-        sys.stdout = Redirect(self.app.output_queue)
-        sys.stderr = Redirect(self.app.output_queue)
+        redirect = Redirect(self.app.output_queue)
+        sys.stdout = redirect
+        sys.stderr = redirect
 
         self.app.output_queue.put(
             f"Started getting info for the {self.audio_type.name} track\n"
@@ -57,6 +58,7 @@ class DownloadThread(Thread):
         sys.stderr = old_stderr
 
         # Hide loading spinner
+        self.app.download_spinner.stop()
         self.app.download_spinner.grid_forget()
 
         # Enable the button again

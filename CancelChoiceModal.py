@@ -57,19 +57,19 @@ class CancelChoiceModal(tk.Toplevel):
 
     def handle_wait_click(self):
         self.destroy()
-        self.update()  # todo easy why update? and below
 
     def handle_quit_click(self):
+        self.app.log("User chose to quit app")
+
         # Close this modal
         self.destroy()
-        self.update()
-        # Stop the download thread and quit the app
 
-        """
-        raise SystemExit exception in the download thread
-        """
+        # Stop the download thread
+        # Raise SystemExit exception in the download thread.
+        # This is equivalent to ctrl-c in the terminal, so it is safer than killing the thread
         ctypes.pythonapi.PyThreadState_SetAsyncExc(
             ctypes.c_long(self.app.thread.ident), ctypes.py_object(SystemExit)
         )
-        # self.thread.kill()
+
+        # Quit the app
         self.app.destroy()
