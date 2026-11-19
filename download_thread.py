@@ -26,12 +26,14 @@ class DownloadThread(Thread):
 
     def run(self):
 
-        # Disable the button to prevent multiple clicks
+        # Disable all buttons to prevent multiple clicks
         self.app.download_button.config(state=tk.DISABLED)
+        self.app.settings_button.config(state=tk.DISABLED)
+        self.app.about_button.config(state=tk.DISABLED)
 
         # Show loading spinner
-        self.app.download_spinner.start()
-        self.app.download_spinner.grid(row=0, column=2, sticky=tk.EW)
+        self.app.gif.start()
+        self.app.gif.pack()
 
         # todo medium you may not need to redirect stdout and stderr see https://github.com/yt-dlp/yt-dlp#adding-logger-and-progress-hook
         # todo medium if you do need these 2 lines below (do above to-do first) maybe you just need stdout and set params['logtostderr']=true https://github.com/yt-dlp/yt-dlp/blob/master/yt_dlp/YoutubeDL.py#L664
@@ -58,11 +60,13 @@ class DownloadThread(Thread):
         sys.stderr = old_stderr
 
         # Hide loading spinner
-        self.app.download_spinner.stop()
-        self.app.download_spinner.grid_forget()
+        self.app.gif.stop()
+        self.app.gif.pack_forget()
 
-        # Enable the button again
+        # Enable the buttons again
         self.app.download_button.config(state=tk.NORMAL)
+        self.app.settings_button.config(state=tk.NORMAL)
+        self.app.about_button.config(state=tk.NORMAL)
 
 
 class AudioType(Enum):

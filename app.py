@@ -4,6 +4,7 @@ import tkinter.font as tkFont
 from datetime import datetime
 from enum import Enum
 import queue
+from PIL import Image, ImageTk
 
 # Custom
 from download_thread import DownloadThread, AudioType
@@ -11,9 +12,12 @@ from audio_choice_modal import AudioChoiceModal
 from cancel_choice_modal import CancelChoiceModal
 from gif_label import GifLabel
 
+# todo medium open output folder when done
 # todo last sort imports and methods in all files
+# todo disable cursor and typing in the output window
 
 
+# todo easy window appears starting in top left when opening
 class App(tk.Tk):
     def __init__(self, unit_test=None):
         super().__init__()
@@ -29,7 +33,7 @@ class App(tk.Tk):
         self.normalFont = tkFont.Font(family="Helvetica", size=12, weight=tkFont.NORMAL)
 
         # Setting window properties
-        self.title("YellowTube Music Downloader :)")
+        self.title("YellowTube")
         self.iconbitmap("resources/icon.ico")
         self.background_color = "yellow2"
         self.configure(background=self.background_color)
@@ -70,37 +74,96 @@ class App(tk.Tk):
         youtube_entry.pack(side=tk.LEFT, padx=5, expand=True, fill=tk.X)
         # Set the keyboard focus to the entry when app starts
         youtube_entry.focus()
-        # self.entry_text.set() # todo last remove when not setting the url before starting
+        self.entry_text.set(
+            "https://www.youtube.com/watch?v=3ZNLxu1RHXc"
+        )  # todo last remove when not setting the url before starting
 
         # Download frame (including spinner)
-        download_grid_frame = tk.Frame(
-            self, width=250, height=40, bg=self.background_color
+        download_height = 30
+        download_frame = tk.Frame(
+            self, height=download_height, bg=self.background_color
         )
-        download_grid_frame.pack()
-        download_grid_frame.grid_columnconfigure(0, uniform=1)
-        download_grid_frame.grid_columnconfigure(1, uniform=3)
-        download_grid_frame.grid_columnconfigure(2, uniform=1)
+        download_frame.pack(fill="x")
+
+        # Spacer frame
+        frame_empty_left = tk.Frame(download_frame, bg=self.background_color, padx=0)
+        frame_empty_left.pack(fill="x", expand=True, side="left")
+        # Add equivalent of 3 button widths into the frame
+        tk.Frame(
+            frame_empty_left,
+            bg=self.background_color,
+            width=(download_height * 3),
+            height=download_height,
+            padx=0,
+        ).pack(side="left", fill="y")
 
         # Download button
         self.download_button = tk.Button(
-            download_grid_frame,
+            download_frame,
             text="Download",
             command=self.on_download_click,
             font=self.normalFont,
             bg=self.background_color,
         )
-        self.download_button.grid(row=0, column=1, sticky=tk.NSEW)
+        self.download_button.pack(side="left", fill="y")
         # Bind 'Enter' key to same function as download button
-        self.bind("<Return>", lambda e: self.on_download_click())
+        self.bind("<Return>", lambda _: self.on_download_click())
 
-        # Loading gif
-        self.loading_gif = GifLabel(
-            download_grid_frame,
-            "loading.gif",
-            width=30,
-            height=30,
+        # Options frame
+        options_frame = tk.Frame(download_frame, bg=self.background_color)
+        options_frame.pack(fill="x", expand=True, side="right")
+
+        # Loading gif frame
+        self.gif_frame = tk.Frame(
+            options_frame,
             bg=self.background_color,
+            width=download_height,
+            height=download_height,
+            padx=0,
         )
+        self.gif_frame.pack(fill="both", side="left")
+        self.gif = GifLabel(
+            self.gif_frame,
+            "loading.gif",
+            bg=self.background_color,
+            width=download_height,
+            height=download_height,
+            padx=0,
+        )
+
+        # Settings
+        settings_image = Image.open("resources/settings.png")
+        settings_image = settings_image.convert("RGBA").resize(
+            (download_height, download_height)
+        )
+        setting_photo_image = ImageTk.PhotoImage(settings_image)
+        self.settings_button = tk.Button(
+            options_frame,
+            image=setting_photo_image,
+            bg=self.background_color,
+            command=self.on_settings_click,
+            padx=0,
+            pady=0,
+        )
+        self.settings_button.image = setting_photo_image
+        self.settings_button.pack(side="right", fill="both")
+
+        # About
+        about_photo_image = Image.open("resources/about.png")
+        about_image = about_photo_image.convert("RGBA").resize(
+            (download_height, download_height)
+        )
+        about_photo_image = ImageTk.PhotoImage(about_image)
+        self.about_button = tk.Button(
+            options_frame,
+            image=about_photo_image,
+            bg=self.background_color,
+            command=self.on_about_click,
+            padx=0,
+            pady=0,
+        )
+        self.about_button.image = about_photo_image
+        self.about_button.pack(side="right", fill="both")
 
         # Output Frame (with Text and Scrollbar)
         output_frame = tk.Frame(self, bg=self.background_color)
@@ -278,6 +341,12 @@ class App(tk.Tk):
                 )
             case _:
                 self.addLine(f"ERROR: Url type '{url_type}' not accounted for")
+
+    def on_settings_click(self):
+        print("on_settings_click")
+
+    def on_about_click(self):
+        print("on_about_click")
 
     def get_url_type(self, url):
         """Gets the url type to help with what to download / display to the user
