@@ -1,3 +1,5 @@
+import os
+import sys
 import tkinter as tk
 from tkinter import filedialog as fd
 import tkinter.font as tkFont
@@ -8,17 +10,22 @@ from PIL import Image, ImageTk
 
 # Custom
 from download_thread import DownloadThread, AudioType
-from audio_choice_modal import AudioChoiceModal
-from cancel_choice_modal import CancelChoiceModal
+from modals.audio_choice_modal import AudioChoiceModal
+from modals.cancel_choice_modal import CancelChoiceModal
+from modals.settings_modal import SettingsModal
 from gif_label import GifLabel
 
 # todo medium open output folder when done
 # todo last sort imports and methods in all files
 # todo disable cursor and typing in the output window
 
+# Note when making a release refer to this number
+CURRENT_VERSION = "v1.0.0"
+
 
 # todo easy window appears starting in top left when opening
 class App(tk.Tk):
+
     def __init__(self, unit_test=None):
         super().__init__()
 
@@ -34,7 +41,7 @@ class App(tk.Tk):
 
         # Setting window properties
         self.title("YellowTube")
-        self.iconbitmap("resources/icon.ico")
+        self.iconbitmap(self.get_resource_path("icon.ico"))
         self.background_color = "yellow2"
         self.configure(background=self.background_color)
 
@@ -74,9 +81,9 @@ class App(tk.Tk):
         youtube_entry.pack(side=tk.LEFT, padx=5, expand=True, fill=tk.X)
         # Set the keyboard focus to the entry when app starts
         youtube_entry.focus()
-        self.entry_text.set(
-            "https://www.youtube.com/watch?v=3ZNLxu1RHXc"
-        )  # todo last remove when not setting the url before starting
+        self.entry_text.set("")
+        #     "https://www.youtube.com/watch?v=3ZNLxu1RHXc"
+        # )  # todo last remove when not setting the url before starting
 
         # Download frame (including spinner)
         download_height = 30
@@ -124,7 +131,7 @@ class App(tk.Tk):
         self.gif_frame.pack(fill="both", side="left")
         self.gif = GifLabel(
             self.gif_frame,
-            "loading.gif",
+            self.get_resource_path("loading.gif"),
             bg=self.background_color,
             width=download_height,
             height=download_height,
@@ -132,7 +139,7 @@ class App(tk.Tk):
         )
 
         # Settings
-        settings_image = Image.open("resources/settings.png")
+        settings_image = Image.open(self.get_resource_path("settings.png"))
         settings_image = settings_image.convert("RGBA").resize(
             (download_height, download_height)
         )
@@ -149,7 +156,7 @@ class App(tk.Tk):
         self.settings_button.pack(side="right", fill="both")
 
         # About
-        about_photo_image = Image.open("resources/about.png")
+        about_photo_image = Image.open(self.get_resource_path("about.png"))
         about_image = about_photo_image.convert("RGBA").resize(
             (download_height, download_height)
         )
@@ -214,7 +221,7 @@ class App(tk.Tk):
         end_pos = f"{self.line_number}.{len(first_word)}"
         self.text.tag_add(first_word, start_pos, end_pos)
 
-    def addLine(self, line):
+    def addLine(self, line: str):
         """Takes the line and adds it to the text output. Handles carriage return.
 
         :param str line: The line taken from the queue i.e. the stdout, before any formatting
@@ -235,7 +242,10 @@ class App(tk.Tk):
             # No carriage detected
             self.append_to_text(line)
             self.highlight_first_word(line)
-            self.line_number += 1
+            # Increase the line number depending if there are new lines in the 'line'.
+            # This can happen if errors are printed to the output text with new lines starting with 'at' to point to places in code
+            self.log(f"line.count(\"\n\") = {line.count("\n")}")
+            self.line_number += line.count("\n")
 
     def process_queue(self):
         """Will try to get a lines from the queue (populated by stdout and stderr)
@@ -343,7 +353,11 @@ class App(tk.Tk):
                 self.addLine(f"ERROR: Url type '{url_type}' not accounted for")
 
     def on_settings_click(self):
+
         print("on_settings_click")
+        modal = SettingsModal(self, CURRENT_VERSION)
+        # todo do you need wait_window if there is a grab_set in SettingsModal constructor?
+        self.wait_window(modal)
 
     def on_about_click(self):
         print("on_about_click")
@@ -373,6 +387,17 @@ class App(tk.Tk):
         else:
             self.destroy()
 
+    def get_resource_path(self, file_name_and_ext):
+        if hasattr(sys, "_MEIPASS"):
+            # See the app.spec file which points temp resources to the Temp\_MEI...\YellowTube\resources folder
+            return os.path.join(
+                sys._MEIPASS, "YellowTube", "resources", file_name_and_ext
+            )
+        # In development case there is no _MEIPASS property
+        return os.path.join(os.path.abspath("."), "resources", file_name_and_ext)
+
+    # todo clear log if starting for first time on new day, maybe put the day in the log file name so you know
+    # doesnt have to be starting the app can be first write to log on a new day, if no file exists remove all log files befroe doing the log
     def log(self, message):
         """Appends logs to a text file since stdout is redirected and print can be messy
 

@@ -8,6 +8,7 @@ class AudioChoiceModal(tk.Toplevel):
         self.app = app
         self.url = url
         self.title("Download Type")
+        self.iconbitmap(app.get_resource_path("icon.ico"))
         self.configure(background=app.background_color)
 
         # Window size

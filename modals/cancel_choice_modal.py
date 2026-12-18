@@ -8,6 +8,7 @@ class CancelChoiceModal(tk.Toplevel):
         tk.Toplevel.__init__(self, *args)
         self.app = app
         self.title("Quit ?")
+        self.iconbitmap(app.get_resource_path("icon.ico"))
         self.configure(background=app.background_color)
 
         # Window size

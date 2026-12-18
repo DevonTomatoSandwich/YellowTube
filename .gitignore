@@ -3,3 +3,6 @@ __pycache__
 log.txt
 unit_testing/output/
 .pytest_cache
+
+build
+dist
